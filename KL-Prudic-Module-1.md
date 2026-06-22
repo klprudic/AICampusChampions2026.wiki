@@ -34,7 +34,7 @@ Answer:
 
 ***
 ## Notes from Reading 2
-<u>**Reading 2</u>:** 
+<u>**Reading 2</u>:** [Stanford HAI AI Index Report 2025](https://hai.stanford.edu/assets/files/hai_ai_index_report_2025.pdf) 
 
 **Guided reading questions:**
 
