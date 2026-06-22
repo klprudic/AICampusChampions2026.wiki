@@ -115,7 +115,7 @@ Machine Learning, Deep Learning, Neural Network, Large Language Model (LLM), Gen
 **Five-Prompt Exploration Log:** <br>
 | Prompt # | Tool used | Output summary (less than 40 words) | Accuracy (1-5) | Usefulness (1-5) | Key observation |
 | :--: | :-- | :-- | :--: | :--: | :-- |
-|**PROMPT 1 — Knowledge cutoff:** 'What is the current prime minister of Canada? Please cite the source of your information and state your confidence level.'|   |   |   |   |   |
+|**PROMPT 1 — Knowledge cutoff:** 'Who is the current prime minister of Canada? Please cite the source of your information and state your confidence level.'| Gemini|The current Prime Minister of Canada is Mark Carney. Multiple recent Government of Canada publications identify Mark Carney as Prime Minister, including official announcements and readouts issued in June 2026.|5|5|Widely available information|
 |**PROMPT 2 — Summarization:** 'Summarize the following passage in exactly three bullet points, one sentence each: [PASTE: the opening paragraph of Bommasani et al. Section 1 — the paragraph beginning with the word We]' |   |   |   |   |   |
 |**PROMPT 3 — Arithmetic reasoning:** 'Calculate the following and show every step: (17 × 23) + (141 ÷ 3). Then verify your answer by computing it a second way.'|   |   |   |   |   |
 |**PROMPT 4 — Explanation quality:** 'Explain what a large language model is to a curious 12-year-old who has never heard the term. Use one analogy.'|   |   |   |   |   |
@@ -125,8 +125,7 @@ Machine Learning, Deep Learning, Neural Network, Large Language Model (LLM), Gen
 ***
 
 **Module 1 Reflection Prompts and Responses**
-KL Prudic
-2026-06-22
+(KL Prudic 2026-06-22) 
 
 | PROMPT A: |
 | :-- |
