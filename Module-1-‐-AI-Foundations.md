@@ -70,10 +70,6 @@ Q4: _What is one finding from the AI Index that you would characterize as a reas
 ***
 ## Notes from Task 1: Guided Reading with Active Annotation 
 
-5. Read the AI Index Executive Summary + Chapters 4 & 6. Add 3 final rows.
-6. Review your table. Circle the 2 rows that most directly connect to your professional work.
-7. Flag any row where your 'Question' column remains unanswered — bring it to the synchronous session.
-
 **Annotation Table**
 
 | Source & page | Claim made by the authors | Evidence or support cited | Questions it raises for my work |
@@ -86,9 +82,9 @@ Q4: _What is one finding from the AI Index that you would characterize as a reas
 |Bommasani et al. 2021, Education, Page 16|Foundation models may enable adaptive and personalized learning by combining information from multiple data sources and modalities.|The authors argue that educational data alone are often insufficient, but broader datasets and multimodal inputs could support more flexible learning systems.|Could a foundation model generate personalized learning activities that help students understand plant–pollinator networks, phenological mismatches, and climate-driven changes in species interactions?|
 |Bommasani et al. 2021, Data, Page 18|Data largely determine the capabilities of foundation models, making transparency, curation, and documentation essential.|The authors emphasize that current training datasets are often poorly documented and propose improved data management through data hubs.|How would biases in biodiversity databases, such as over representation of well-sampled butterfly species or well-sampled regions, influence predictions of plant-insect interaction networks under climate change?
 
-|Stanford HAI AI Index Report 2025, , Page | | | |
-|Stanford HAI AI Index Report 2025, , Page | | | |
-|Stanford HAI AI Index Report 2025, , Page | | | |
+|Stanford HAI AI Index Report 2025, Executive Summary, Page | | | |
+|Stanford HAI AI Index Report 2025, Chapter 4, Page | | | |
+|Stanford HAI AI Index Report 2025, Chapter 6, Page | | | |
 
 ***
 ## Notes from Task 2: Personal Concept Map Construction
