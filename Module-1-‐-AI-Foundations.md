@@ -79,7 +79,7 @@ Answer:
 
 | Source & page | Claim made by the authors | Evidence or support cited | Questions it raises for my work |
 | :-- | :-- | :-- | :-- |
-|<br> | | |
+|Introduction, Page 4 |Foundation models are trained on broad datasets using self-supervision and can be adapted to many downstream tasks.| Examples include BERT, GPT-3, and CLIP; GPT-3 demonstrates broad adaptability through prompting despite not being explicitly trained for many tasks.|Can a single foundation model trained on diverse ecological data (species observations, images, climate data, trait databases) be adapted to predict host-plant associations, pollinator interactions, and species distributions? |
 | <br> | | |
 | <br> | | |
 | <br> | | |
