@@ -60,12 +60,11 @@ Q4: _What is one finding from the AI Index that you would characterize as a reas
 **Key terms**
 | Term |My Definition|
 | :-- | :-- |
-| **Benchmark** | |
-| **Frontier model** | |
-| **Reasoning benchmark (e.g., MMLU. GPQA)** | |
-| **AI adoption rate** | |
-| **Compute scaling** | |
-
+| **Benchmark** |A benchmark is a standard test that lets you compare and contrast different models on the same task, kind of like running the same controlled experiment with different treatments.|
+| **Frontier model** |A frontier model is the most advanced, state-of-the-art AI system at a given time that sets the bar everyone else is trying to catch up to and go past.|
+| **Reasoning benchmark (e.g., MMLU. GPQA)** |A reasoning benchmark (like MMLU or GPQA) is a standardized set of hard questions used to see how well an AI model can predict accurately in an uncertain/new environment rather than just repeat patterns|
+| **AI adoption rate** |AI adoption rate is how quickly people and the institutions they work for start using AI tools in their real work, kind of like tracking how fast an adaptive phenotype spreads through a population after it appears. |
+| **Compute scaling** |Is the idea that AI systems generally get better when you throw more computing power at them such as more data processing, bigger models, or more GPUs. It assumes computers are resource limited.|
 
 ***
 ## Notes from Task 1: Guided Reading with Active Annotation 
@@ -83,8 +82,8 @@ Q4: _What is one finding from the AI Index that you would characterize as a reas
 |Bommasani et al. 2021, Data, Page 18|Data largely determine the capabilities of foundation models, making transparency, curation, and documentation essential.|The authors emphasize that current training datasets are often poorly documented and propose improved data management through data hubs.|How would biases in biodiversity databases, such as over representation of well-sampled butterfly species or well-sampled regions, influence predictions of plant-insect interaction networks under climate change?
 |Stanford HAI AI Index Report 2025, Executive Summary, Pages 3-5|The Stanford AI Index Report 2025 finds that AI capabilities are rapidly advancing while adoption and economic integration are accelerating across industry, governance, and society.|AI use through time is reported with a clear uptick in energy, data centers, and platform engagement, especially since 2020|These trends suggest that the same rapidly improving AI tools could enhance plant–insect ecological research by enabling better species distribution modeling, automated biodiversity monitoring, and large-scale analysis of species interactions under climate change while potentially reducing graduate training opportunities.|
 
-|Stanford HAI AI Index Report 2025, Chapter 4, Page | | | |
-|Stanford HAI AI Index Report 2025, Chapter 6, Page | | | |
+|Stanford HAI AI Index Report 2025, Chapter 4, Pages 215-279| | | |
+|Stanford HAI AI Index Report 2025, Chapter 6, Pages 325-362| | | |
 
 ***
 ## Notes from Task 2: Personal Concept Map Construction
