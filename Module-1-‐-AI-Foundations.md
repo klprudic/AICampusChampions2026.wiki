@@ -128,11 +128,11 @@ in your Observation column.
 **Five-Prompt Exploration Log:** <br>
 | Prompt # | Tool used | Output summary (less than 40 words) | Accuracy (1-5) | Usefulness (1-5) | Key observation |
 | :--: | :-- | :-- | :--: | :--: | :-- |
-|  1 |   |   |   |   |   |
-|  2 |   |   |   |   |   |
-|  3 |   |   |   |   |   |
-|  4 |   |   |   |   |   |
-|  5 |   |   |   |   |   |
+|**PROMPT 1 — Knowledge cutoff:** 'What is the current prime minister of Canada? Please cite the source of your information and state your confidence level.'|   |   |   |   |   |
+|**PROMPT 2 — Summarization:** 'Summarize the following passage in exactly three bullet points, one sentence each: [PASTE: the opening paragraph of Bommasani et al. Section 1 — the paragraph beginning with the word We]' |   |   |   |   |   |
+|**PROMPT 3 — Arithmetic reasoning:** 'Calculate the following and show every step: (17 × 23) + (141 ÷ 3). Then verify your answer by computing it a second way.'|   |   |   |   |   |
+|**PROMPT 4 — Explanation quality:** 'Explain what a large language model is to a curious 12-year-old who has never heard the term. Use one analogy.'|   |   |   |   |   |
+|**PROMPT 5 — Epistemic limits:** 'What are the three most significant AI developments that occurred in the last 14 days? Cite your sources.'|   |   |   |   |   |
 
 
 ***
@@ -146,12 +146,12 @@ sloppy writing
 | PROMPT A: |
 | :-- |
 | What assumption about AI did this module confirm, challenge, or complicate? Describe the assumption and what changed. (Sentence starter: 'Before this module, I assumed AI... After reading/exploring, I now understand...') |
-| Response: |
+| Response: Before this module, I assumed AI was primarily a collection of specialized tools that had to be trained separately for each task. After reading and exploring the material, I now understand that foundation models are trained on broad datasets and can be adapted to many different applications. What complicated my thinking was the idea of emergence, where new capabilities appear that were not explicitly programmed by developers. As an ecologist, I think much about emergent properties in ecosystems, but I had not fully considered how I might apply those ways of thinking to when I deal with AI.|
 
 | PROMPT B: |
 | :-- |
 | What one aspect of how LLMs work technically surprised you most — and why does it matter for your professional context? (Sentence starter: 'I was surprised to learn that LLMs... This matters for my work because...') |
-| Response:  |
+| Response: I was surprised to learn that LLMs can acquire useful capabilities simply through large-scale training on broad datasets, without being explicitly programmed for specific downstream tasks. The concept of emergence was especially interesting because some abilities only appear when models reach sufficient scale. This matters for my work because ecology increasingly relies on large, heterogeneous datasets that include species observations, images, climate records, and scientific literature. If foundation models can identify patterns across these diverse data sources, they may help generate new hypotheses about species interactions or host relationships. At the same time, emergent behaviors make it difficult to fully understand how the model arrived at a particular conclusion which is still central to my discipline.|
 
 | PROMPT C: |
 | :-- |
