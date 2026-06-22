@@ -79,12 +79,12 @@ Answer:
 
 | Source & page | Claim made by the authors | Evidence or support cited | Questions it raises for my work |
 | :-- | :-- | :-- | :-- |
-|Introduction, Page 4 |Foundation models are trained on broad datasets using self-supervision and can be adapted to many downstream tasks.| Examples include BERT, GPT-3, and CLIP; GPT-3 demonstrates broad adaptability through prompting despite not being explicitly trained for many tasks.|Can a single foundation model trained on diverse ecological data (species observations, images, climate data, trait databases) be adapted to predict host-plant associations, pollinator interactions, and species distributions? |
-| <br> | | |
-| <br> | | |
-| <br> | | |
-| <br> | | |
-| <br> | | |
+|Introduction, Page 4 |Foundation models are trained on broad datasets using self-supervision and can be adapted to many downstream tasks.| Examples include BERT, GPT-3, and CLIP; GPT-3 demonstrates broad adaptability through prompting despite not being explicitly trained for many tasks.|Can a single foundation model trained on diverse ecological data (species observations, images, climate data, trait databases) be adapted to predict host-plant associations, pollinator interactions, and species distributions?|
+|Machine Learning , Page 4|Machine learning represented an early form of homogenization because many applications could use the same learning algorithm.|Algorithms such as logistic regression were applied across diverse tasks.|Can a single modeling framework be used across multiple ecological questions, such as predicting herbivory, pollination, and extinction risk?|
+|Deep Learning, Page 5|Deep learning increased homogenization by allowing the same architecture to be used across many applications.|Common architectures can be applied to different domains without specialized feature-engineering pipelines.|Could a single ecological foundation model architecture analyze camera trap images, herbarium specimens, and species occurrence records simultaneously?|
+| | | | |
+| | | | |
+| | | | |
 
 
 ***
@@ -140,14 +140,11 @@ in your Observation column.
 ## Notes from Task 4: Reflection Journal — Entry 1 
 
 
-**Step-by-step instructions:**
-1. Open your journal document. Write a header: 'Module 1 Reflection | [Your Name] | [Date]'
-2. Write continuously for 25 minutes. Address each of the three prompts below in sequence.
-3. Aim for 80–130 words per prompt (250–400 words total). Use the sentence starters if you are stuck.
-4. In the final 5 minutes, re-read and underline one sentence you want to remember or discuss.
-5. Do not edit for style. This is a thinking document — clarity of idea matters; polish does not.
-
-**Reflection prompts — respond to all three:**
+**Module 1 Reflection Prompts and Responses**
+KL Prudic
+2026-06-22
+80–130 words per prompt
+sloppy writing
 
 | PROMPT A: |
 | :-- |
