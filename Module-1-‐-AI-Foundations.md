@@ -1,4 +1,4 @@
-## <u>Module 1 Activities</u>: [Instructions](https://github.com/UA-AI2S/AI-Champions/wiki/Module-1:-AI-Foundations) 
+## <u>Module 1 Activities and [Instructions](https://github.com/UA-AI2S/AI-Champions/wiki/Module-1:-AI-Foundations)</u> 
 
 ***
 ## Notes from Reading 1
