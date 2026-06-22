@@ -94,25 +94,7 @@ Q4: _What is one finding from the AI Index that you would characterize as a reas
 ## Notes from Task 2: Personal Concept Map Construction
 <img width="1069" height="574" alt="image" src="https://github.com/user-attachments/assets/7f1fa88d-c325-4311-a642-23b6e62b07ca" />
 
-**Step-by-step instructions:**
-1. Open your diagramming tool. Create a blank canvas. Place the following 7 nodes, spaced widely across the canvas: Artificial Intelligence,
-Machine Learning, Deep Learning, Neural Network, Large Language Model (LLM), Generative AI, Foundation Model.
-2. Connect any two nodes you believe have a relationship. Label every arrow with the relationship type (e.g., 'is a type of,' 'uses,' 'enables,' 'produces').
-3. Inside or beside each node, write your own one-sentence definition — in your own words, not copied from the paper.
-4. Add at least one concrete example for each node (e.g., for LLM: 'Claude 3.5 Sonnet, GPT-4o, Gemini 1.5 Pro').
-5. Check directionality: is your map hierarchical (AI as broadest) or networked? Both are valid — but make it intentional.
-6. Export as an image (PNG or JPG). Date-stamp the filename: e.g., 'ConceptMap_Week1_YourName.png'.
-
-**Concept map checklist — verify before submitting:**
-
-| List |  
-| :-- | 
-| All 7 required nodes present? (check off above)| 
-| Every connection arrow has a label? | 
-| Every node has a personal definition in your own words? | 
-| Every node has at least one concrete example? | 
-| One connection I am most uncertain about (write it here to discuss): |
-
+A hierarchical model screen shot. I'm uncertain about it all. 
 
 ***
 ## Notes from Task 3: Structured LLM Exploration
