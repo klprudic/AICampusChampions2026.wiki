@@ -7,23 +7,26 @@
 **Guided reading questions and responses:**
 
 Q1: _How do Bommasani et al. define a 'foundation model'? What two properties (training approach + adaptation range) are central to the definition?_
-Answer: 
+
+*Answer:* The authors define a foundation model as a large-scale artificial intelligence model that is trained on broad, diverse datasets, typically using self-supervised learning, and can then be adapted to perform many different downstream tasks. Rather than being built for a single purpose, these models serve as a general foundation upon which specialized applications can be developed. Two properties are central to this definition. First, the models are trained on massive amounts of broadly representative data using self-supervision at scale. Second, they are highly adaptable and can be applied across a wide range of tasks, domains, and applications without requiring a completely new model for each use case.
 
 
 Q2: _What does the paper mean by 'emergence,' and why does this property make foundation models difficult to predict even for their creators?_
-Answer: 
 
+*Answer:* The authors use the term emergence to describe capabilities that arise unexpectedly when models are trained at very large scales. These abilities are not explicitly programmed into the model and often cannot be predicted from the performance of smaller versions. As a result, new behaviors may appear only after a model reaches a certain size or level of complexity. This makes foundation models difficult to understand and forecast because even the researchers who develop them may not fully anticipate what capabilities—or limitations—will emerge during training. From an ecological perspective, emergence is analogous to ecosystem-level properties that arise from interactions among species and environmental conditions rather than from any single component alone.
 
 Q3: _The authors identify 'homogenization' as a double-edged property. What are the opportunity and the risk they associate with it?_
-Answer: 
+
+*Answer:* The authors argue that homogenization creates both opportunities and risks. On the positive side, a single foundation model can be adapted efficiently for many different applications, allowing researchers and practitioners to leverage a common, powerful platform rather than repeatedly developing models from scratch. This can accelerate innovation, reduce costs, and improve accessibility across fields. However, homogenization also means that flaws embedded in the foundation model—such as biases, inaccuracies, or security vulnerabilities—can propagate across all downstream applications. Consequently, errors in the foundational layer may be amplified and distributed broadly throughout society, much like a disturbance in a keystone ecological process can cascade through an entire ecosystem.
 
 
 Q4: _Which example capability mentioned in Section 2 is most directly relevant to work in your professional domain? Why?_
-Answer: 
+
+*Answer:* 
  
 
 **Key terms**
-| Term | Your definition (in your own words) |
+| Term | My Definition|
 | :-- | :-- |
 | **Foundational model**  | |
 | **Fine-tuning** | |
