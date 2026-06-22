@@ -94,7 +94,7 @@ Q4: _What is one finding from the AI Index that you would characterize as a reas
 ## Notes from Task 2: Personal Concept Map Construction
 <img width="1069" height="574" alt="image" src="https://github.com/user-attachments/assets/7f1fa88d-c325-4311-a642-23b6e62b07ca" />
 
-I created a hierarchical model, and I'm uncertain about it all. 
+I created a hierarchical concept map, and I'm uncertain about it all. 
 
 ***
 ## Notes from Task 3: Structured LLM Exploration
