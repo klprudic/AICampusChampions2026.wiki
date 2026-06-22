@@ -54,7 +54,7 @@ Q4: _What is one finding from the AI Index that you would characterize as a reas
 Answer:
 
 **Key terms**
-| Term | Your definition (in your own words) |
+| Term |My Definition|
 | :-- | :-- |
 | **Benchmark** | |
 | **Frontier model** | |
@@ -116,7 +116,19 @@ Machine Learning, Deep Learning, Neural Network, Large Language Model (LLM), Gen
 | Prompt # | Tool used | Output summary (less than 40 words) | Accuracy (1-5) | Usefulness (1-5) | Key observation |
 | :--: | :-- | :-- | :--: | :--: | :-- |
 |**PROMPT 1 — Knowledge cutoff:** 'Who is the current prime minister of Canada? Please cite the source of your information and state your confidence level.'| Gemini|The current Prime Minister of Canada is Mark Carney. Multiple recent Government of Canada publications identify Mark Carney as Prime Minister, including official announcements and readouts issued in June 2026.|5|5|Widely available information|
-|**PROMPT 2 — Summarization:** 'Summarize the following passage in exactly three bullet points, one sentence each: [PASTE: the opening paragraph of Bommasani et al. Section 1 — the paragraph beginning with the word We]' |   |   |   |   |   |
+|**PROMPT 2 — Summarization:** 'Summarize the following passage in exactly three bullet points, one sentence each: This report investigates an emerging paradigm for building artificial intelligence (AI) systems
+based on a general class of models which we term foundation models.2 A foundation model is any
+model that is trained on broad data (generally using self-supervision at scale) that can be adapted
+(e.g., fine-tuned) to a wide range of downstream tasks; current examples include BERT [Devlin et al.
+2019], GPT-3 [Brown et al. 2020], and CLIP [Radford et al. 2021]. From a technological point of view,
+foundation models are not new — they are based on deep neural networks and self-supervised
+learning, both of which have existed for decades. However, the sheer scale and scope of foundation
+models from the last few years have stretched our imagination of what is possible; for example,
+GPT-3 has 175 billion parameters and can be adapted via natural language prompts to do a passable
+job on a wide range of tasks despite not being trained explicitly to do many of those tasks [Brown
+et al. 2020]. At the same time, existing foundation models have the potential to accentuate harms,
+and their characteristics are in general poorly understood. Given their impending widespread
+deployment, they have become a topic of intense scrutiny [Bender et al. 2021]. ' |Gemini|*Foundation models are AI systems trained on broad datasets, typically through large-scale self-supervised learning, that can be adapted to many different downstream tasks. *Although foundation models build on established technologies such as deep neural networks and self-supervised learning, their unprecedented scale has enabled new capabilities across a wide range of applications.* Despite their impressive versatility and growing adoption, foundation models remain poorly understood and may amplify harms, prompting increased scrutiny from researchers and society.   |   |   |   |
 |**PROMPT 3 — Arithmetic reasoning:** 'Calculate the following and show every step: (17 × 23) + (141 ÷ 3). Then verify your answer by computing it a second way.'|   |   |   |   |   |
 |**PROMPT 4 — Explanation quality:** 'Explain what a large language model is to a curious 12-year-old who has never heard the term. Use one analogy.'|   |   |   |   |   |
 |**PROMPT 5 — Epistemic limits:** 'What are the three most significant AI developments that occurred in the last 14 days? Cite your sources.'|   |   |   |   |   |
