@@ -1,4 +1,4 @@
-## <u>KL Prudic Module 1 Activities</u>: 
+## <u>Module 1 Activities</u>: 
 
 ***
 
