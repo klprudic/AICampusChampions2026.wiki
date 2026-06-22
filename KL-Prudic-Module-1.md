@@ -1,8 +1,9 @@
-## <u>Module 1 Activities</u>: 
+## <u>Module 1 Activities</u>: [Instructions](https://github.com/UA-AI2S/AI-Champions/wiki/Module-1:-AI-Foundations) 
 
 ***
-
 ## Notes from Reading 1
+**Reading 
+
 **Guided reading questions and responses:**
 
 Q1: _How do Bommasani et al. define a 'foundation model'? What two properties (training approach + adaptation range) are central to the definition?_
