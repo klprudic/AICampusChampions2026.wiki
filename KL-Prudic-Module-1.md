@@ -1,38 +1,27 @@
-## A template to be copied to your Github wiki and filled out along your activities of Module 1. 
-
-**Please feel free to customize it.**
-
-<p><img src="https://images.unsplash.com/photo-1507925921958-8a62f3d1a50d?q=80&w=1476&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" width=800>
-
-**Image credit:** [Kelly Sikkema](https://unsplash.com/@kellysikkema). Unsplash.com.
+## KL Prudic Module 1 Activities 
 
 ***
 
 ## Notes from Reading 1
+**Guided reading questions and responses:**
 
-**Guided reading questions (annotate answers as you go):**
-
-Q1: How do Bommasani et al. define a 'foundation model'? What two properties (training approach + adaptation range) are central to the definition?
-
+Q1: _How do Bommasani et al. define a 'foundation model'? What two properties (training approach + adaptation range) are central to the definition?_
 Answer: 
 
 
-Q2: What does the paper mean by 'emergence,' and why does this property make foundation models difficult to predict even for their creators?
-
+Q2: _What does the paper mean by 'emergence,' and why does this property make foundation models difficult to predict even for their creators?_
 Answer: 
 
 
-Q3: The authors identify 'homogenization' as a double-edged property. What are the opportunity and the risk they associate with it?
-
+Q3: _The authors identify 'homogenization' as a double-edged property. What are the opportunity and the risk they associate with it?_
 Answer: 
 
 
-Q4: Which example capability mentioned in Section 2 is most directly relevant to work in your professional domain? Why?
-
+Q4: _Which example capability mentioned in Section 2 is most directly relevant to work in your professional domain? Why?_
 Answer: 
  
 
-**Key terms -- write your own definition after reading:**
+**Key terms**
 | Term | Your definition (in your own words) |
 | :-- | :-- |
 | **Foundational model**  | |
@@ -41,23 +30,25 @@ Answer:
 | **Emergence** | | 
 | **Homogenization** | | 
 
+
+***
 ## Notes from Reading 2
 
-**What to look for as you read:**
+**Guided reading questions:**
 
-* The headline technical trends: where has AI performance improved most dramatically in the past year?
-* The data on AI adoption in professional knowledge-work contexts — compare to your own experience.
-* The education chapter: what does the evidence show about AI use by students and faculty?
-* Any statistic that you would want to cite when advising a colleague skeptical about AI's real-world impact.
+Q1: _What benchmark domains show the largest AI performance gains in the most recent reporting year?_
+Answer:
 
-**Guided reading questions (annotate answers as you go):**
+Q2: _According to the Index, how has workplace adoption of generative AI changed among knowledge workers year-over-year?_
+Answer:
 
-* Q1: What benchmark domains show the largest AI performance gains in the most recent reporting year?
-* Q2: According to the Index, how has workplace adoption of generative AI changed among knowledge workers year-over-year?
-* Q3: What does the Index report about AI-related educational offerings (courses, degrees, training programs)?
-* Q4: What is one finding from the AI Index that you would characterize as a reason for caution rather than enthusiasm?
+Q3: _What does the Index report about AI-related educational offerings (courses, degrees, training programs)?_
+Answer:
 
-**Key terms -- write your own definition after reading:**
+Q4: _What is one finding from the AI Index that you would characterize as a reason for caution rather than enthusiasm?_
+Answer:
+
+**Key terms**
 | Term | Your definition (in your own words) |
 | :-- | :-- |
 | **Benchmark** | |
@@ -67,7 +58,8 @@ Answer:
 | **Compute scaling** | |
 
 
-## Notes from Task 1: Guided Reading with Active Annotation [60 min]
+***
+## Notes from Task 1: Guided Reading with Active Annotation 
 
 **Step-by-step instructions:**
 1. Open both readings and your Annotation Table below (print or keep open in a second window).
@@ -90,8 +82,8 @@ Answer:
 | <br> | | |
 
 
-### Notes from Task 2: Personal Concept Map Construction [45 min]
-
+***
+## Notes from Task 2: Personal Concept Map Construction
 
 **Step-by-step instructions:**
 1. Open your diagramming tool. Create a blank canvas. Place the following 7 nodes, spaced widely across the canvas: Artificial Intelligence,
@@ -112,7 +104,9 @@ Machine Learning, Deep Learning, Neural Network, Large Language Model (LLM), Gen
 | Every node has at least one concrete example? | 
 | One connection I am most uncertain about (write it here to discuss): |
 
-## Notes from Task 3: Structured LLM Exploration — Five-Prompt Protocol [45 min]
+
+***
+## Notes from Task 3: Structured LLM Exploration — Five-Prompt Protocol
 
 **Step-by-step instructions:**
 1. Open Claude.ai or Google Gemini free tier. Start a brand new conversation — do not use an existing one.
@@ -136,7 +130,9 @@ in your Observation column.
 |  4 |   |   |   |   |   |
 |  5 |   |   |   |   |   |
 
-## Notes from Task 4: Reflection Journal — Entry 1 [30 min]
+
+***
+## Notes from Task 4: Reflection Journal — Entry 1 
 
 
 **Step-by-step instructions:**
