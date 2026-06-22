@@ -129,17 +129,17 @@ Machine Learning, Deep Learning, Neural Network, Large Language Model (LLM), Gen
 
 | PROMPT A: |
 | :-- |
-| What assumption about AI did this module confirm, challenge, or complicate? Describe the assumption and what changed. (Sentence starter: 'Before this module, I assumed AI... After reading/exploring, I now understand...') |
+|<i>What assumption about AI did this module confirm, challenge, or complicate? Describe the assumption and what changed.</i> (Sentence starter: 'Before this module, I assumed AI... After reading/exploring, I now understand...') |
 |<u>Response</u>: Before this module, I assumed AI was primarily a collection of specialized tools that had to be trained separately for each task. After reading and exploring the material, I now understand that foundation models are trained on broad datasets and can be adapted to many different applications. What complicated my thinking was the idea of emergence, where new capabilities appear that were not explicitly programmed by developers. As an ecologist, I think much about emergent properties in ecosystems, but I had not fully considered how I might apply those ways of thinking to when I deal with AI.|
 
 | PROMPT B: |
 | :-- |
-| What one aspect of how LLMs work technically surprised you most — and why does it matter for your professional context? (Sentence starter: 'I was surprised to learn that LLMs... This matters for my work because...') |
+|<i>What one aspect of how LLMs work technically surprised you most — and why does it matter for your professional context?</i> (Sentence starter: 'I was surprised to learn that LLMs... This matters for my work because...') |
 |<u>Response</u>: I was surprised to learn that LLMs can acquire useful capabilities simply through large-scale training on broad datasets, without being explicitly programmed for specific downstream tasks. The concept of emergence was especially interesting because some abilities only appear when models reach sufficient scale. This matters for my work because ecology increasingly relies on large, heterogeneous datasets that include species observations, images, climate records, and scientific literature. If foundation models can identify patterns across these diverse data sources, they may help generate new hypotheses about species interactions or host relationships. At the same time, emergent behaviors make it difficult to fully understand how the model arrived at a particular conclusion which is still central to my discipline.|
 
 | PROMPT C: |
 | :-- |
-|  Name one specific recurring task in your role that you now think could be affected by current AI. Be concrete: name the task, identify the AI mechanism, and describe one realistic impact scenario — positive or cautionary. (Sentence starter: 'One task I perform regularly is [specific task]. Based on what I learned, [specific AI mechanism] could [specific impact]...') |
+|<i>Name one specific recurring task in your role that you now think could be affected by current AI. Be concrete: name the task, identify the AI mechanism, and describe one realistic impact scenario — positive or cautionary.</i> (Sentence starter: 'One task I perform regularly is [specific task]. Based on what I learned, [specific AI mechanism] could [specific impact]...') |
 |<u>Response</u>: One task I perform regularly is reviewing and synthesizing scientific literature when developing research projects and writing manuscripts. Based on what I learned, foundation models that use adaptation and in-context learning could help summarize large bodies of ecological research and identify connections across studies much more quickly than manual review. A realistic positive scenario is that AI could help me find patterns linking climate change, host-plant distributions, and insect population dynamics that I might otherwise overlook. A cautionary aspect is that the model could confidently generate inaccurate summaries or overlook important studies, so expert review would still be necessary.|
 
 ***
