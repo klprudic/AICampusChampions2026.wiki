@@ -22,17 +22,17 @@ Q3: _The authors identify 'homogenization' as a double-edged property. What are 
 
 Q4: _Which example capability mentioned in Section 2 is most directly relevant to work in your professional domain? Why?_
 
-*Answer:* 
+*Answer:* For ecological research, the capability most directly relevant is vision. Modern ecology increasingly relies on image-based data collected from camera traps, drones, satellites, and automated monitoring systems. Foundation models for computer vision have the potential to improve species identification, habitat mapping, phenological monitoring, and biodiversity assessments at unprecedented spatial and temporal scales. These capabilities could greatly enhance our ability to track ecological change, forecast species distributions, and support conservation decision-making. As ecological datasets continue to grow in size and complexity, vision-based foundation models may become an essential tool for biodiversity science and environmental management.
  
 
 **Key terms**
 | Term | My Definition|
 | :-- | :-- |
-| **Foundational model**  | |
-| **Fine-tuning** | |
-| **In-context learning** | | 
-| **Emergence** | | 
-| **Homogenization** | | 
+| **Foundational Model**  |A foundation model is a large AI model trained on broad, diverse datasets, typically using self-supervised learning, that can be adapted to perform many different downstream tasks. It serves as a general-purpose foundation for building specialized applications.|
+| **Fine-tuning** |Fine-tuning is the process of adapting a foundation model to a specific task by further training it on task-specific data. This allows the model to specialize while leveraging the knowledge acquired during large-scale pretraining.|
+| **In-context learning** |In-context learning refers to a model's ability to perform a new task based on examples or instructions provided within a prompt, without updating its parameters through additional training. The model learns from the context of the interaction rather than through fine-tuning.| 
+| **Emergence** |Emergence describes capabilities or behaviors that appear in foundation models as they scale up in size and training data but are not evident in smaller models. These unexpected abilities make model performance difficult to predict, even for the researchers who created them.| 
+| **Homogenization** |Homogenization is the widespread use of a single foundation model as the basis for many downstream applications. While this creates efficiencies and accelerates innovation, it also means that any biases, errors, or vulnerabilities in the foundation model can be inherited by all systems built upon it. Think less cream floating to the top.| 
 
 
 ***
