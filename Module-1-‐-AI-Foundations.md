@@ -8,21 +8,21 @@
 
 Q1: _How do Bommasani et al. define a 'foundation model'? What two properties (training approach + adaptation range) are central to the definition?_
 
-*Answer:* The authors define a foundation model as a large-scale artificial intelligence model that is trained on broad, diverse datasets, typically using self-supervised learning, and can then be adapted to perform many different downstream tasks. Rather than being built for a single purpose, these models serve as a general foundation upon which specialized applications can be developed. Two properties are central to this definition. First, the models are trained on massive amounts of broadly representative data using self-supervision at scale. Second, they are highly adaptable and can be applied across a wide range of tasks, domains, and applications without requiring a completely new model for each use case.
+<u>Answer</u>: The authors define a foundation model as a large-scale artificial intelligence model that is trained on broad, diverse datasets, typically using self-supervised learning, and can then be adapted to perform many different downstream tasks. Rather than being built for a single purpose, these models serve as a general foundation upon which specialized applications can be developed. Two properties are central to this definition. First, the models are trained on massive amounts of broadly representative data using self-supervision at scale. Second, they are highly adaptable and can be applied across a wide range of tasks, domains, and applications without requiring a completely new model for each use case.
 
 
 Q2: _What does the paper mean by 'emergence,' and why does this property make foundation models difficult to predict even for their creators?_
 
-*Answer:* The authors use the term emergence to describe capabilities that arise unexpectedly when models are trained at very large scales. These abilities are not explicitly programmed into the model and often cannot be predicted from the performance of smaller versions. As a result, new behaviors may appear only after a model reaches a certain size or level of complexity. This makes foundation models difficult to understand and forecast because even the researchers who develop them may not fully anticipate what capabilities—or limitations—will emerge during training. From an ecological perspective, emergence is analogous to ecosystem-level properties that arise from interactions among species and environmental conditions rather than from any single component alone.
+<u>Answer</u>:* The authors use the term emergence to describe capabilities that arise unexpectedly when models are trained at very large scales. These abilities are not explicitly programmed into the model and often cannot be predicted from the performance of smaller versions. As a result, new behaviors may appear only after a model reaches a certain size or level of complexity. This makes foundation models difficult to understand and forecast because even the researchers who develop them may not fully anticipate what capabilities—or limitations—will emerge during training. From an ecological perspective, emergence is analogous to ecosystem-level properties that arise from interactions among species and environmental conditions rather than from any single component alone.
 
 Q3: _The authors identify 'homogenization' as a double-edged property. What are the opportunity and the risk they associate with it?_
 
-*Answer:* The authors argue that homogenization creates both opportunities and risks. On the positive side, a single foundation model can be adapted efficiently for many different applications, allowing researchers and practitioners to leverage a common, powerful platform rather than repeatedly developing models from scratch. This can accelerate innovation, reduce costs, and improve accessibility across fields. However, homogenization also means that flaws embedded in the foundation model—such as biases, inaccuracies, or security vulnerabilities—can propagate across all downstream applications. Consequently, errors in the foundational layer may be amplified and distributed broadly throughout society, much like a disturbance in a keystone ecological process can cascade through an entire ecosystem.
+<u>Answer</u>:* The authors argue that homogenization creates both opportunities and risks. On the positive side, a single foundation model can be adapted efficiently for many different applications, allowing researchers and practitioners to leverage a common, powerful platform rather than repeatedly developing models from scratch. This can accelerate innovation, reduce costs, and improve accessibility across fields. However, homogenization also means that flaws embedded in the foundation model—such as biases, inaccuracies, or security vulnerabilities—can propagate across all downstream applications. Consequently, errors in the foundational layer may be amplified and distributed broadly throughout society, much like a disturbance in a keystone ecological process can cascade through an entire ecosystem.
 
 
 Q4: _Which example capability mentioned in Section 2 is most directly relevant to work in your professional domain? Why?_
 
-*Answer:* For ecological research, the capability most directly relevant is vision. Modern ecology increasingly relies on image-based data collected from camera traps, drones, satellites, and automated monitoring systems. Foundation models for computer vision have the potential to improve species identification, habitat mapping, phenological monitoring, and biodiversity assessments at unprecedented spatial and temporal scales. These capabilities could greatly enhance our ability to track ecological change, forecast species distributions, and support conservation decision-making. As ecological datasets continue to grow in size and complexity, vision-based foundation models may become an essential tool for biodiversity science and environmental management.
+<u>Answer:</u> For ecological research, the capability most directly relevant is vision. Modern ecology increasingly relies on image-based data collected from camera traps, drones, satellites, and automated monitoring systems. Foundation models for computer vision have the potential to improve species identification, habitat mapping, phenological monitoring, and biodiversity assessments at unprecedented spatial and temporal scales. These capabilities could greatly enhance our ability to track ecological change, forecast species distributions, and support conservation decision-making. As ecological datasets continue to grow in size and complexity, vision-based foundation models may become an essential tool for biodiversity science and environmental management.
  
 
 **Key terms**
@@ -42,16 +42,20 @@ Q4: _Which example capability mentioned in Section 2 is most directly relevant t
 **Guided reading questions:**
 
 Q1: _What benchmark domains show the largest AI performance gains in the most recent reporting year?_
-Answer:
+
+<u>Answer</u>:
 
 Q2: _According to the Index, how has workplace adoption of generative AI changed among knowledge workers year-over-year?_
-Answer:
+
+<u>Answer</u>:
 
 Q3: _What does the Index report about AI-related educational offerings (courses, degrees, training programs)?_
-Answer:
+
+<u>Answer</u>:
 
 Q4: _What is one finding from the AI Index that you would characterize as a reason for caution rather than enthusiasm?_
-Answer:
+
+<u>Answer</u>:
 
 **Key terms**
 | Term |My Definition|
@@ -119,7 +123,7 @@ Machine Learning, Deep Learning, Neural Network, Large Language Model (LLM), Gen
 |**PROMPT 2 - Summarization:** 'Summarize the following passage in exactly three bullet points, one sentence each: This report investigates ...' |Gemini| 1. Foundation models are AI systems trained on broad datasets, typically through large-scale self-supervised learning, that can be adapted to many different downstream tasks; 2. Although foundation models build on established technologies such as deep neural networks and self-supervised learning, their unprecedented scale has enabled new capabilities across a wide range of applications; 3. Despite their impressive versatility and growing adoption, foundation models remain poorly understood and may amplify harms, prompting increased scrutiny from researchers and society.|4|5|Very useful for summarizing large amounts of text from disparate sources, but hard to verify in those cases|
 |**PROMPT 3 - Arithmetic reasoning:** 'Calculate the following and show every step: (17 × 23) + (141 ÷ 3). Then verify your answer by computing it a second way.'|Gemini||17 x 23 = 391; 141 ÷ 3 = 47 => 438 both ways|5|1|Computers are good at calculations, GenAI seems like not the best tool for this task|
 |**PROMPT 4 - Explanation quality:** 'Explain what a large language model is to a curious 12-year-old who has never heard the term. Use one analogy.'|Gemini|A large language model is a computer program trained on huge amounts of text that predicts and writes words It is like social media influencer who has watched millions of posts and learned to guess what comes next in messages|3|2|Meh, not terribly creative|
-|**PROMPT 5 - Epistemic limits:** 'What are the three most significant AI developments that occurred in the last 14 days? Cite your sources.'|   |   |Recent AI news includes: Anthropic expanding compute supply via Micron partnerships, continued high-profile researcher movement between Google, OpenAI, and Anthropic, and the EU finalizing stricter AI-generated content labeling rules under the AI Act. Sources include Reuters and EU Commission releases.|4|3|Useful if you are aggregating media information across a large scale, but verification will be tricky. 
+|**PROMPT 5 - Epistemic limits:** 'What are the three most significant AI developments that occurred in the last 14 days? Cite your sources.'|   |Gemini|Recent AI news includes: Anthropic expanding compute supply via Micron partnerships, continued high-profile researcher movement between Google, OpenAI, and Anthropic, and the EU finalizing stricter AI-generated content labeling rules under the AI Act. Sources include Reuters and EU Commission releases.|4|3|Useful if you are aggregating media information across a large scale, but verification will be tricky.| 
 
 
 ***
