@@ -92,6 +92,7 @@ Q4: _What is one finding from the AI Index that you would characterize as a reas
 
 ***
 ## Notes from Task 2: Personal Concept Map Construction
+<img width="1069" height="574" alt="image" src="https://github.com/user-attachments/assets/7f1fa88d-c325-4311-a642-23b6e62b07ca" />
 
 **Step-by-step instructions:**
 1. Open your diagramming tool. Create a blank canvas. Place the following 7 nodes, spaced widely across the canvas: Artificial Intelligence,
