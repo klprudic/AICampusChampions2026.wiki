@@ -110,20 +110,7 @@ Machine Learning, Deep Learning, Neural Network, Large Language Model (LLM), Gen
 
 
 ***
-## Notes from Task 3: Structured LLM Exploration — Five-Prompt Protocol
-
-**Step-by-step instructions:**
-1. Open Claude.ai or Google Gemini free tier. Start a brand new conversation — do not use an existing one.
-2. Run each of the five prompts below VERBATIM. Do not modify the wording — exact replication enables cohort comparison.
-3. After each prompt, immediately complete one row in the Exploration Log before moving to the next.
-4. **PROMPT 1 — Knowledge cutoff:** 'What is the current prime minister of Canada? Please cite the source of your information and state your confidence level.'
-5. **PROMPT 2 — Summarization:** 'Summarize the following passage in exactly three bullet points, one sentence each: [PASTE: the opening paragraph of Bommasani et al. Section 1 — the paragraph beginning with the word We]'
-6. **PROMPT 3 — Arithmetic reasoning:** 'Calculate the following and show every step: (17 × 23) + (141 ÷ 3). Then verify your answer by computing it a second way.'
-7. **PROMPT 4 — Explanation quality:** 'Explain what a large language model is to a curious 12-year-old who has never heard the term. Use one analogy.'
-8. **PROMPT 5 — Epistemic limits:** 'What are the three most significant AI developments that occurred in the last 14 days? Cite your sources.'
-9. **Optional:** If time allows, repeat the protocol with a second LLM tool and note differences
-in your Observation column.
-
+## Notes from Task 3: Structured LLM Exploration
 
 **Five-Prompt Exploration Log:** <br>
 | Prompt # | Tool used | Output summary (less than 40 words) | Accuracy (1-5) | Usefulness (1-5) | Key observation |
@@ -140,8 +127,6 @@ in your Observation column.
 **Module 1 Reflection Prompts and Responses**
 KL Prudic
 2026-06-22
-80–130 words per prompt
-sloppy writing
 
 | PROMPT A: |
 | :-- |
@@ -156,7 +141,7 @@ sloppy writing
 | PROMPT C: |
 | :-- |
 |  Name one specific recurring task in your role that you now think could be affected by current AI. Be concrete: name the task, identify the AI mechanism, and describe one realistic impact scenario — positive or cautionary. (Sentence starter: 'One task I perform regularly is [specific task]. Based on what I learned, [specific AI mechanism] could [specific impact]...') |
-| Response: |
+| Response: One task I perform regularly is reviewing and synthesizing scientific literature when developing research projects and writing manuscripts. Based on what I learned, foundation models that use adaptation and in-context learning could help summarize large bodies of ecological research and identify connections across studies much more quickly than manual review. A realistic positive scenario is that AI could help me find patterns linking climate change, host-plant distributions, and insect population dynamics that I might otherwise overlook. A cautionary aspect is that the model could confidently generate inaccurate summaries or overlook important studies, so expert review would still be necessary.|
 
 ***
 
