@@ -2,7 +2,7 @@
 
 ***
 ## Notes from Reading 1
-Reading 1: [Bommasani et al. 2021](https://arxiv.org/pdf/2108.07258) 
+**Reading 1:** [Bommasani et al. 2021](https://arxiv.org/pdf/2108.07258) 
 
 **Guided reading questions and responses:**
 
