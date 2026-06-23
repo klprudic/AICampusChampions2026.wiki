@@ -1,6 +1,6 @@
 ### :cactus: Welcome to my AICampusChampions2026 wiki. I appreciate you being here. 
 
-In this wiki, I will document my various activities for Modules 1 - 5 using the provided markdown templates
+In this wiki, I will document my various activities for Modules 1 - 6 using the provided markdown templates
 
 * [Module 1 - AI Foundations](https://github.com/klprudic/AICampusChampions2026/wiki/Module-1-%E2%80%90-AI-Foundations)
 * [Module 2 - Generative AI](https://github.com/klprudic/AICampusChampions2026/wiki/Module-2-%E2%80%90-Generative-AI)
