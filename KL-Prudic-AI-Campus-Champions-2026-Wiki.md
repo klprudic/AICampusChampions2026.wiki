@@ -1,4 +1,4 @@
-Welcome to my AICampusChampions2026 wiki. I appreciate you being here. 
+:butterfly: Welcome to my AICampusChampions2026 wiki. I appreciate you being here. 
 
 In this wiki, I will document my various activities for Modules 1 - 5 using the provided markdown templates
 
