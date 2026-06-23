@@ -43,19 +43,19 @@ Q4: _Which example capability mentioned in Section 2 is most directly relevant t
 
 Q1: _What benchmark domains show the largest AI performance gains in the most recent reporting year?_
 
-<u>Answer</u>:
+<u>Answer</u>:In the most recent reporting year (2024), the benchmark domains showing the largest AI performance gains were coding, PhD-level science reasoning, and multi-modal understanding. These gains were largely driven by new AI reasoning paradigms, such as test-time compute used in models like OpenAI's o1 and o3, which iteratively "think' by scenario outcomes through complex problems before outputting a final answer. And researchers are proposing even more difficult AI model evaluations, such as Humanity's Last Exam and FrontierMath, where current AI performance remains very low (8.8% and 2%, respectively).
 
 Q2: _According to the Index, how has workplace adoption of generative AI changed among knowledge workers year-over-year?_
 
-<u>Answer</u>:
+<u>Answer</u>: According to the 2025 AI Index, workplace adoption of generative AI has experienced an unprecedented surge, more than doubling among organizations year-over-year. Of particular note are dramatic rise in organizational use (2023 => 33% to 2024 => 71%), adoption among knowledge workers primarily in computer science/math and communications/marketing, and a partial integration into most daily tasks (~25% of tasks), and clear geographic shifts with adoption (Silicon Valley before New Orleans). 
 
 Q3: _What does the Index report about AI-related educational offerings (courses, degrees, training programs)?_
 
-<u>Answer</u>:
+<u>Answer</u>: The 2025 AI Index reports a significant expansion in AI-related educational offerings, particularly at the postsecondary level, while noting that K-12 integration is progressing despite gaps in teacher expertise and infrastructure. AI-specific postsecondary education is expanding rapidly in the United States, with a near-doubling of AI-specific degree offerings and master's graduates alongside continued national leadership in global technology degree production. Simultaneously, while global K-12 computer science access has doubled since 2019, significant gaps in teacher readiness and infrastructure persist as 46% of organizations anticipate a major need for workforce re-skilling within three years.
 
 Q4: _What is one finding from the AI Index that you would characterize as a reason for caution rather than enthusiasm?_
 
-<u>Answer</u>:
+<u>Answer</u>: One significant finding from the 2025 AI Index that serves as a reason for caution is the record-high increase in reported AI-related incidents, which rose to 233 in 2024, a 56.4% increase over the previous year. Of particular concern is the cybersecurity mitigation gap, 66% of organizations consider cybersecurity a relevant risk, only 55% are actively working to mitigate it. Eek.
 
 **Key terms**
 | Term |My Definition|
