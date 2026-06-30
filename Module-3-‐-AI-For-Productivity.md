@@ -34,7 +34,7 @@ Q4: _What is one methodological limitation of this study that would affect your 
 
 ***
 ## Notes from Reading 2
-<u>**Reading 2</u>:** [Dell'Acqua et al., 2023](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4573321)
+<u>**Reading 2</u>:** [Dell'Acqua et al. 2023](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4573321)
 
 **Guided reading questions and responses:**
 
