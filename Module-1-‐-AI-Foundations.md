@@ -25,7 +25,7 @@ Q4: _Which example capability mentioned in Section 2 is most directly relevant t
 <u>Answer:</u> For ecological research, the capability most directly relevant is vision. Modern ecology increasingly relies on image-based data collected from camera traps, drones, satellites, and automated monitoring systems. Foundation models for computer vision have the potential to improve species identification, habitat mapping, phenological monitoring, and biodiversity assessments at unprecedented spatial and temporal scales. These capabilities could greatly enhance our ability to track ecological change, forecast species distributions, and support conservation decision-making. As ecological datasets continue to grow in size and complexity, vision-based foundation models may become an essential tool for biodiversity science and environmental management.
  
 
-**Key terms**
+**Key terms:**
 | Term | My Definition|
 | :-- | :-- |
 | **Foundational Model**  |A foundation model is a large AI model trained on broad, diverse datasets, typically using self-supervised learning, that can be adapted to perform many different downstream tasks. It serves as a general-purpose foundation for building specialized applications.|
@@ -57,7 +57,7 @@ Q4: _What is one finding from the AI Index that you would characterize as a reas
 
 <u>Answer</u>: One significant finding from the 2025 AI Index that serves as a reason for caution is the record-high increase in reported AI-related incidents, which rose to 233 in 2024, a 56.4% increase over the previous year. Of particular concern is the cybersecurity mitigation gap, 66% of organizations consider cybersecurity a relevant risk, only 55% are actively working to mitigate it. Eek.
 
-**Key terms**
+**Key terms:**
 | Term |My Definition|
 | :-- | :-- |
 | **Benchmark** |A benchmark is a standard test that lets you compare and contrast different models on the same task, kind of like running the same controlled experiment with different treatments.|
