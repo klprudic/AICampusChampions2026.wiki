@@ -2,23 +2,23 @@
 
 ***
 ## Notes from Reading 1
-<u>**Reading 1</u>:** []()
+<u>**Reading 1</u>:** [Noy & Zhang 2023](https://economics.mit.edu/sites/default/files/inline-files/Noy_Zhang_1_0.pdf)
 
 **Guided reading questions and responses:**
 
-Q1: _
+Q1: _What type of tasks were used in the Noy & Zhang experiment? Are these tasks representative of the most cognitively demanding work in your professional role?_
 
 <u>Answer:</u>
 
-Q2: _
+Q2: _The study found that AI 'compressed' the skill distribution — lower-skilled workers improved more. What are the institutional implications of this finding for how AI tools are deployed in higher education staff contexts?_
 
 <u>Answer:</u>
 
-Q3: _
+Q3: _The paper found quality improvements in addition to time savings. What metric was used to assess 'quality,' and is that metric applicable to the documents you produce?_
 
 <u>Answer:</u>
 
-Q4: _
+Q4: _What is one methodological limitation of this study that would affect your confidence in applying its findings to your specific work context?_
 
 <u>Answer:</u>
 
@@ -26,27 +26,31 @@ Q4: _
 **Key terms:**
 | Term | My Definition|
 | :-- | :-- |
-
+| **Randomized controlled trial (RCT)** | |
+| **Treatment effect** | |
+| **Skill compression** | |
+| **Task completion time** | |
+| **Output quality assessment** | |
 
 ***
 ## Notes from Reading 2
-<u>**Reading 2</u>:** []()
+<u>**Reading 2</u>:** [Dell'Acqua et al., 2023](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4573321)
 
 **Guided reading questions and responses:**
 
-Q1: _
+Q1: _What is the 'jagged frontier' and why is it 'jagged' rather than a smooth capability boundary?_
 
 <u>Answer:</u>
 
-Q2: _
+Q2: _How did the authors identify which tasks were 'inside' vs. 'outside' the frontier experimentally? What implications does this classification method have for practitioners who cannot run experiments?_
 
 <u>Answer:</u>
 
-Q3: _
+Q3: _What does the 'centaur' collaboration style mean in this paper? What does the 'cyborg' style mean? Which is more appropriate for a professional task you would like to automate with GenAI?_
 
 <u>Answer:</u>
 
-Q4: _
+Q4: _The paper found performance degradation for AI-assisted workers on outside- frontier tasks. What cognitive mechanism do the authors propose to explain this? Do you find the explanation convincing?_
 
 <u>Answer:</u>
 
@@ -54,22 +58,67 @@ Q4: _
 **Key terms:**
 | Term | My Definition|
 | :-- | :-- |
+| **Jagged technological frontier** | |
+| **Centaur collaboration** | |
+| **Cyborg collaboration** | |
+| **Over-reliance** |   |
+| **Inside-frontier task** |  |
+| **Outside-frontier task** |  |
 
 ***
-## Task 1:
+## Task 1: Professional Task Workflow
+
+| Task name | Frequency | Time/Instance | Cognitive demand (1-5) | AI integration potential (1-5) | Data sensitivity (1-5) | Top candidate? Y/N |
+| :-- | :-- | :-- | :-- | :-- | :-- | :-- |
+| <br> |  |  |  |  |  |  |
+| <br> |  |  |  |  |  |  |
+| <br> |  |  |  |  |  |  |
+| <br> |  |  |  |  |  |  |
+| <br> |  |  |  |  |  |  |
+
+***
+## Task 2: Gen AI-Assisted Task Completion
+
+| Task description (specific — not 'email' but the exact type, audience, and purpose): |
+| :-- |
+|  <br>   |
+|  <br>   |
+
+| Tool(s) used. Data sensitivity confirmed: Low / Medium: |
+| :-- |
+|  <br>   |
+
+
+| Normal time for this task (from memory): ___. Actual time this session: ___ |
+| :-- |
+|  <br>   |
+
+ PROMPT SEQUENCE — add rows for each prompt used: |
+| :-- |
+|  <br>   |
+
+***
+## Task 3: Academic Integrity Scenario Analysis
+
+[Source Reading](https://github.com/UA-AI2S/AI-Champions/blob/main/docs/AcademicIntegrityScenarios.md)
+
+| Scenario | Appropriate? Y/N/Depends | Disclose? Y/N | To whom | Policy cited | 1-sentence reasoning |
+| :-- | :-- | :-- | :-- | :-- | :-- |
+|  <br> |  |  |  |  |  |
+|  <br> |  |  |  |  |  |
+|  <br> |  |  |  |  |  |
+|  <br> |  |  |  |  |  |
 
 
 ***
-## Task 2:
-
-
-***
-## Task 3:
-
-
-***
-## Task 4:
-
+## Task 4:Personal Gen AI Workflow Sketch
+BOX 1 — Task entry point: What triggers this workflow? What is the desired output?
+BOX 2 — Data inputs: What information goes in? Data sensitivity classification (Low/Med/High)
+BOX 3 — AI tool selected + rationale: Why this tool for this task? Is it institutionally approved?
+BOX 4 — Prompt strategy: What prompting approach (zero-shot, few-shot, CoT)? Role specification?
+BOX 5 — AI output review checkpoint: What specifically do you check? For accuracy? Tone? Bias? Completeness?
+BOX 6 — Human verification step: What human action confirms quality before the output is used?
+BOX 7 — Output + disclosure decision: Format, destination, and disclosure action (if any)
 
 *** 
 
