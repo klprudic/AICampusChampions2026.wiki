@@ -1,1 +1,183 @@
-Text hold
+## :cactus: <u>Module 2 [Instructions](https://github.com/UA-AI2S/AI-Champions/wiki/Module-2:-Generative-AI) and Activities
+
+***
+## Notes from Reading 1
+<u>**Reading 1</u>:** [Wei et al. 2022](https://proceedings.neurips.cc/paper_files/paper/2022/file/9d5609613524ecf4f15af0f7b31abca4-Paper-Conference.pdf) 
+
+**Guided reading questions and responses:**
+
+Q1: _What exactly is added to a prompt to make it a chain-of-thought prompt? Reproduce the structure from Figure 1._
+
+<u>Answer:</u>
+
+Q2: _This paper chain-of-thought benefits are 'emergent' — they appear only in sufficiently large models. What does this imply for practitioners using smaller or older LLMs?_
+
+<u>Answer:</u>
+
+Q3: _The paper tests chain-of-thought on arithmetic, symbolic reasoning, and commonsense reasoning tasks. Which of these task types is most analogous to tasks you perform professionally?_
+
+<u>Answer:</u>
+
+Q4: _What is the key limitation of the few-shot chain-of-thought approach identified by the authors? Does this concern apply to your planned Task 2 use case?_ 
+
+<u>Answer:</u> 
+
+**Key terms:**
+| Term | My Definition|
+| :-- | :-- |
+| **Chain-of-thought prompting** | |
+| **Zero-shot prompting** | |
+| **Few-shot prompting** | |
+| **Reasoning chain** | |
+| **Emergent ability** | | 
+
+***
+## Notes from Reading 2
+<u>**Reading 2</u>:** [Ji et al. 2023](https://dl.acm.org/doi/full/10.1145/3571730)
+
+
+**Guided reading questions and responses:**
+
+Q1: _How does this paper formally define hallucination in Natural Language Generation? What is the relationship between 'faithfulness' and 'factuality' in their framework?_
+
+<u>Answer:</u>
+
+Q2: _What is the difference between intrinsic and extrinsic hallucination? Give one example of each that could occur in an academic professional document._
+
+<u>Answer:</u>
+
+Q3: _The paper identifies several causes of hallucination in the training process. Which cause do you think is hardest to mitigate through prompt engineering alone?_
+
+<u>Answer:</u>
+
+Q4: _What type of hallucination would you most need to guard against in the professional tasks you identified in your Module 1 reflection?_
+
+<u>Answer:</u>
+
+**Key terms:**
+| Term | Your definition (in your own words) |
+| :-- | :-- |
+| **Hallucinations (Natural Language Generation)** | |
+| **Intrinsic hallucination** | |
+| **Extrinsic hallucination** |  |
+| **Faithfulness** | |
+| **Factually grounding** | |
+
+***
+## Task 1: Structured Tool Comparison
+
+**Five-Task Comparison Matrix — complete all cells:**<br>
+| Prompt | Tool A name | Output summary | Accuracy (1-5) | Relevance (1-5) | Format (1-5) | Tool B name | Output summary | Accuracy (1-5) | Relevance (1-5) | Format (1-5) |
+| :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
+|  <br>    |     |     |     |     |     |     |     |     |     |    |
+|   <br>   |     |     |     |     |     |     |     |     |     |    |
+|  <br>    |     |     |     |     |     |     |     |     |     |    |
+|  <br>    |     |     |     |     |     |     |     |     |     |    |
+| <br>     |     |     |     |     |     |     |     |     |     |    |
+
+***
+## Task 2: Prompt Engineering Lab
+
+**Prompt Engineering Iteration Log:** <br>
+
+| My target task (describe specifically — not 'emails' but the specific type, audience, and purpose): |
+| :-- |
+|  <br>  |
+|  <br>   |
+|  <br>    |
+
+| VERSION 1 - Zero-shot prompt (written verbatim):  | 
+| :-- |
+| <br>    |
+| <br>     |
+| <br>     |
+
+| Version 1 output quality (1–5): ___. Two weaknesses I identified: | 
+| :-- |
+|  <br>    |
+|  <br>    |
+|  <br>    |
+
+|VERSION 2 - +Role specification (written verbatim — included Version 1 plus new role addition): | 
+| :-- |
+|  <br>    |
+|  <br>    |
+|  <br>    |
+
+
+| Version 2 output quality (1–5): ___. What improved vs. Version 1: | 
+| :-- |
+|   <br>   |
+|   <br>   |
+|  <br>    |
+
+
+| VERSION 3 - +Few-shot example (example, then prompt): | 
+| :-- |
+|  <br>    |
+|  <br>    |
+|  <br>    |
+
+
+
+| Version 3 output quality (1–5): ___. What improved vs. Version 2: | 
+| :-- |
+|  <br>    |
+|  <br>    |
+|  <br>    |
+
+
+
+| VERSION 4 - +Chain-of-thought instruction (write full verbatim Version 4 prompt): | 
+| :-- |
+|   <br>   |
+|  <br>    |
+|  <br>    |
+
+
+
+| Version 4 output quality (1–5): ___. What improved vs. Version 3: | 
+| :-- |
+|   <br>   |
+|  <br>    |
+|  <br>    |
+
+| 150-word reflective note - which technique produced the biggest jump? What remains unresolved? | 
+| :-- |
+|   <br>   |
+|  <br>    |
+|  <br>    |
+
+***
+## Task 3: Hallucination Detection Audit
+
+**Hallucination Audit Log - add rows as needed for each claim:**<br>
+| Text | Claim (verbatim or paraphrased) | Accurate? Y/N/Uncertain | Verification Source | Hallucination type | Severity Low/Med/High |
+| :-- | :-- | :-- | :-- | :-- | :-- |
+| <br>  |  |  |  |  |  |
+| <br>  |  |  |  |  |  |
+| <br>  |  |  |  |  |  |
+| <br>  |  |  |  |  |  |
+| <br>  |  |  |  |  |  |
+| <br>  |  |  |  |  |  |
+| <br>  |  |  |  |  |  |
+| <br>  |  |  |  |  |  |
+| <br>  |  |  |  |  |  |
+| <br>  |  |  |  |  |  |
+
+***
+## Task 4: AI Tool Landscape Annotation
+
+**Tool Annotation Table:**<br>
+| Tool name | Modality | Access status | Best use case for my role | Key institutional concern |
+| :-- | :-- | :-- | :-- | :-- |
+| <br> |  |  |  |  |
+| <br> |  |  |  |  |
+| <br> |  |  |  |  |
+| <br> |  |  |  |  |
+
+
+*** 
+
+Created: 06/23/2026 (KL Prudic)
+
