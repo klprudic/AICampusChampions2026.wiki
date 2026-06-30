@@ -111,7 +111,7 @@ Q4: _The paper found performance degradation for AI-assisted workers on outside-
 
 
 ***
-## Task 4:Personal Gen AI Workflow Sketch
+## Task 4: Personal Gen AI Workflow Sketch
 BOX 1 — Task entry point: What triggers this workflow? What is the desired output?
 BOX 2 — Data inputs: What information goes in? Data sensitivity classification (Low/Med/High)
 BOX 3 — AI tool selected + rationale: Why this tool for this task? Is it institutionally approved?
