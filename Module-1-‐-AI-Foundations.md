@@ -1,4 +1,4 @@
-## :lady_beetle: <u>Module 1 Activities and [Instructions](https://github.com/UA-AI2S/AI-Champions/wiki/Module-1:-AI-Foundations)</u> 
+## :lady_beetle: <u>Module 1 [Instructions](https://github.com/UA-AI2S/AI-Champions/wiki/Module-1:-AI-Foundations) and Activities
 
 ***
 ## Notes from Reading 1
