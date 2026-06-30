@@ -67,7 +67,7 @@ Q4: _What is one finding from the AI Index that you would characterize as a reas
 | **Compute scaling** |Is the idea that AI systems generally get better when you throw more computing power at them such as more data processing, bigger models, or more GPUs. It assumes computers are resource limited.|
 
 ***
-## Notes from Task 1: Guided Reading with Active Annotation 
+## Task 1: Guided Reading with Active Annotation 
 
 **Annotation Table**
 
@@ -85,13 +85,13 @@ Q4: _What is one finding from the AI Index that you would characterize as a reas
 |Stanford HAI AI Index Report 2025, Chapter 6, Pages 325-362|The authors of Chapter 6 claim that U.S. federal grant funding for AI-related research has experienced a massive surge, growing nearly nineteenfold from $230 million (2013) to $4.5 billion (2023)|They support this claim with their own research. They used natural language processing (NLP) to analyze data from the USA spending platform, identifying a total of 18,399 AI-specific grants awarded by major agencies like the National Science Foundation and the Department of Health and Human Services|It remains to be seen if these public investments for AI will be influential broadly in ecology, or just go to specific, small groups of researchers.|
 
 ***
-## Notes from Task 2: Personal Concept Map Construction
+## Task 2: Personal Concept Map Construction
 <img width="1069" height="574" alt="image" src="https://github.com/user-attachments/assets/7f1fa88d-c325-4311-a642-23b6e62b07ca" />
 
 I created a hierarchical concept map, and I'm uncertain about all of it! 
 
 ***
-## Notes from Task 3: Structured LLM Exploration
+## Task 3: Structured LLM Exploration
 
 **Five-Prompt Exploration Log:** <br>
 | Prompt # | Tool used | Output summary (less than 40 words) | Accuracy (1-5) | Usefulness (1-5) | Key observation |
