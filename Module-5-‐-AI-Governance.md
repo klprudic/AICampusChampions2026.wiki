@@ -28,8 +28,8 @@ Q4: _How does the NIST AI RMF's definition of 'AI risk' compare to the way your 
 **Key terms:**
 | Term | My Definition|
 | :-- | :-- |
-| **Risk Management Framework Core Functions ** | |
-| **AI Trustworthiness Properties ** | |
+| **Risk Management Framework Core Functions** | |
+| **AI Trustworthiness Properties** | |
 | **AI Actor** | |
 | **Risk Management** | |
 | **Principles-Based Governance** | |
