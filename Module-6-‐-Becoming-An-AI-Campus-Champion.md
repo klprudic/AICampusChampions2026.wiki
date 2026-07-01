@@ -1,4 +1,4 @@
-## :bug: <u>Module 5 [Instructions](https://github.com/UA-AI2S/AI-Champions/wiki/Module-5:-AI-Governance) and Activities
+## :sunflower: <u>Module 6 [Instructions](https://github.com/UA-AI2S/AI-Champions/wiki/Module-6:-Becoming-an-AI-Campus-Champion) and Activities
 
 ***
 ## Notes from Reading 1
