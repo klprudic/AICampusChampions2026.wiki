@@ -26,11 +26,11 @@ Q4: _If a university deployed a facial recognition system for building access ma
 **Key terms:**
 | Term | My Definition|
 | :-- | :-- |
-| **Intersectional bias** | |
-| **Fitzpatrick skin type scale** | |
-| **Representation bias** | |
-| **Benchmark dataset bias** | |
-| **Accuracy disparity** | |
+| **Intersectional Bias** | |
+| **Fitzpatrick Skin Type Scale** | |
+| **Representation Bias** | |
+| **Benchmark Dataset Bias** | |
+| **Accuracy Disparity** | |
 
 ***
 ## Notes from Reading 2
@@ -59,9 +59,9 @@ Q4: _Wei et al. (2022), from Module 2, argue that emergent reasoning capabilitie
 | :-- | :-- |
 | **Stochastic Parrot** | |
 | **Bias Encoding in Training Data** | |
-| **Representation bias** | |
+| **Representation Bias** | |
 | **Misdirected Research Efforts** | |
-| **Coherence without comprehension** | |
+| **Coherence Without Comprehension** | |
 
 ***
 ## Task 1: Structured Case Study Analysis
