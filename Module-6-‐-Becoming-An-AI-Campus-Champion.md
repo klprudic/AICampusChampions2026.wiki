@@ -68,7 +68,7 @@ Q4: _When designing an AI literacy learning experience for your colleagues, at w
 | **Learning Objective Verb** | |
 | **Metacognitive Knowledge** | |
 | **Bloom's Revised Taxonomy** | |
-| **Measurable Learning Objective| |
+| **Measurable Learning Objective** | |
 
 ***
 ## Task 1: AI Adoption Initiative Design Canvas
