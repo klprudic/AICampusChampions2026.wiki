@@ -33,8 +33,7 @@ Q4: _This article identifies 'knowledge stewarding' as a key CoP function — th
 | **Community (CoP)** | |
 | **Practice (CoP)** | |
 | **Knowledge stewardship** | |
-| **Legitimate Peripheral
-participation** | |
+| **Legitimate Peripheral Participation** | |
 
 ***
 ## Notes from Reading 2
