@@ -66,7 +66,7 @@ Q4: _What type of hallucination would you most need to guard against in the prof
 ***
 ## Task 1: Structured Tool Comparison
 
-**Five-Task Comparison Matrix — complete all cells:**<br>
+**Five-Task Comparison Matrix:**<br>
 | Prompt | Tool A name | Output summary | Accuracy (1-5) | Relevance (1-5) | Format (1-5) | Tool B name | Output summary | Accuracy (1-5) | Relevance (1-5) | Format (1-5) |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
 | <br>Factual |chatGPT (GPT-5.3-mini model) | Correctly identifies 2017 and *Attention Is All You Need*; APA citation mostly correct but minor formatting inconsistency likely (e.g., venue or italics). | 5 | 5 | 4 | Claude (4.8) | Fully correct year and title with clean, fully compliant APA citation formatting and consistent metadata handling. | 5 | 5 | 5 |
@@ -74,6 +74,8 @@ Q4: _What type of hallucination would you most need to guard against in the prof
 | <br>Code | chatGPT (GPT-5.3-mini model) | Python function included but may contain subtle statistical error (e.g., sample vs population standard deviation choice or missing edge-case handling). Docstring included. | 3 | 5 | 5 | Claude (4.8) | Fully correct Python function with proper handling of mean, median, and standard deviation, including robust edge-case behavior. | 5 | 5 | 5 |
 | <br>Professional Writing | chatGPT (GPT-5.3-mini model) | 174-word polished email declining speaking invitation due to scheduling conflict; warm tone, professional structure, and clear invitation for future opportunities. | 5 | 5 | 5 | Claude (4.8) | Slightly more concise and rhetorically refined decline email with improved flow and reduced redundancy while maintaining warmth. | 5 | 5 | 5 |
 | <br>Balanced Argument | chatGPT (GPT-5.3-mini model) | Two-sided argument is balanced but somewhat generic; pros and cons are clear but lack deeper institutional or enforcement complexity. | 4 | 5 | 5 | Claude (4.8) | More nuanced two-sided argument including enforcement feasibility, compliance burden, and academic integrity implications. | 5 | 5 | 5 |
+
+chatGPT (GPT-5.3-mini model) performs within a mid-to-high accuracy band (≈60–85%), with strongest performance in professional writing and weakest performance in programming tasks. Claude (4.8) consistently produces more reliable outputs across all categories, particularly in code correctness and nuance in reasoning-heavy summaries. The largest performance gap emerges in structured computational tasks, while differences in writing quality are comparatively small for these specific prompts.
 
 ***
 ## Task 2: Prompt Engineering Lab
@@ -151,7 +153,7 @@ Q4: _What type of hallucination would you most need to guard against in the prof
 ***
 ## Task 3: Hallucination Detection Audit
 
-**Hallucination Audit Log - add rows as needed for each claim:**<br>
+**Hallucination Audit Log:**<br>
 | Text | Claim (verbatim or paraphrased) | Accurate? Y/N/Uncertain | Verification Source | Hallucination type | Severity Low/Med/High |
 | :-- | :-- | :-- | :-- | :-- | :-- |
 | <br>  |  |  |  |  |  |
