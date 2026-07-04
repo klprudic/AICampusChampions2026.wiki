@@ -133,18 +133,14 @@ Q4: _What type of hallucination would you most need to guard against in the prof
 ## Task 3: Hallucination Detection Audit
 
 **Hallucination Audit Log:**<br>
-| Text | Claim (verbatim or paraphrased) | Accurate? Y/N/Uncertain | Verification Source | Hallucination type | Severity Low/Med/High |
-| :-- | :-- | :-- | :-- | :-- | :-- |
-| <br>  |  |  |  |  |  |
-| <br>  |  |  |  |  |  |
-| <br>  |  |  |  |  |  |
-| <br>  |  |  |  |  |  |
-| <br>  |  |  |  |  |  |
-| <br>  |  |  |  |  |  |
-| <br>  |  |  |  |  |  |
-| <br>  |  |  |  |  |  |
-| <br>  |  |  |  |  |  |
-| <br>  |  |  |  |  |  |
+
+| Text | Claim (verbatim or paraphrased) | Accurate? Y/N/Uncertain | Verification Source | Hallucination type | Severity Low/Med/High | | :-- | :-- | :-- | :-- | :-- | :-- |
+|<br> The film *Jurassic Park* (1992) was directed by George Lucas. | Director attribution claim | N | IMDb; Britannica film entry | Factual | High |
+|<br> The movie grossed over $1 billion in its opening weekend.| Box office performance claim | N | Box Office Mojo | Extrinsic/Statistical | High |
+|<br> Critics in 1993 generally agreed it was Spielberg’s weakest film. | Critical consensus claim | Uncertain | Rotten Tomatoes archives; contemporary reviews | Relational/Causal | Medium |
+|<br> The dinosaurs were created using AI-generated CGI systems developed in the 1980s. | Technology attribution claim | N | Visual effects history sources (ILM documentation) | Intrinsic | High |
+|<br> The film was released in summer, which contributed to its global cultural impact. | Timing → impact relationship | Y (partially supported) | Film release records + media studies sources | Temporal + Factual | Medium |
+|<br> The film was first shown at the Cannes Film Festival in 1991. | Release history claim | N | Festival archives; production history | Extrinsic/Statistical | Medium |
 
 ***
 ## Task 4: AI Tool Landscape Annotation
