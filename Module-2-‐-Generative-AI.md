@@ -82,69 +82,53 @@ chatGPT (GPT-5.3-mini model) performs within a mid-to-high accuracy band (≈60�
 
 **Prompt Engineering Iteration Log:** <br>
 
-| My target task (describe specifically — not 'emails' but the specific type, audience, and purpose): |
+| My target task: |
 | :-- |
 |  <br>4-criteria rubric, GenEd online course, film review with GenAI|
 
-| VERSION 1 - Zero-shot prompt (written verbatim):  | 
-| :-- |
+| VERSION 1 - Zero-shot prompt:  | 
+|:-- |
 | <br>Create a 4-criteria rubric for grading a freshman film studies assignment involving a GenAI-generated Gene Siskel-style film review followed by student revision and justification|
 
-| Version 1 output quality (1–5): ___. Two weaknesses I identified: | 
+| Version 1 - Output | Notes | 
 | :-- | :-- |
 |  <br>Summary|A basic rubric with four criteria: film analysis quality, creativity of Siskel-style voice imitation, quality of revision/edits, and writing mechanics/clarity. Each criterion includes brief performance descriptors (excellent, good, fair, poor).|
 |  <br>Quality Score|3|
 |  <br> Weaknesses|1) Criteria are too generic and not tightly aligned to GenAI-specific learning objectives (e.g., prompt use, critique of AI output). 2) Performance levels are underdeveloped and lack measurable or behavioral descriptors. |
 
-|VERSION 2 - +Role specification (written verbatim — included Version 1 plus new role addition): | 
+|VERSION 2 - Role specification prompt: | 
 | :-- | 
-|  <br>    |
-|  <br>    |
-|  <br>    |
+|  <br> You are an experienced curriculum designer at a research-intensive university who specializes in media literacy and generative AI pedagogy. Create a 4-criteria rubric for grading a freshman film studies assignment involving a GenAI-generated Gene Siskel-style film review followed by student revision and justification.|
 
 
-| Version 2 output quality (1–5): ___. What improved vs. Version 1: | 
+| | Version 2 - Output | Notes | 
 | :-- | :-- |
-|   <br>   |
-|   <br>   |
-|  <br>    |
+|   <br> Summary  | Rubric becomes more structured, explicitly adding criteria for “AI engagement and critique” alongside analysis, voice imitation, and revision quality. Descriptors become more precise, referencing observable student behaviors (e.g., “identifies limitations of AI output”).|
+|   <br> Quality Score |4|
 
 
-| VERSION 3 - +Few-shot example (example, then prompt): | 
+| VERSION 3 - Few-shot example: | 
 | :-- |
-|  <br>    |
-|  <br>    |
-|  <br>    |
+|  <br> You are an experienced curriculum designer at a research-intensive university who specializes in media literacy and generative AI pedagogy. Example of a strong rubric criterion: AI Reflection & Revision Quality: Excellent work clearly identifies specific strengths and weaknesses of the GenAI output, provides evidence-based revisions, and explains why changes improve accuracy, tone, or interpretive depth. Create a 4-criteria rubric for grading a freshman film studies assignment involving a GenAI-generated Gene Siskel-style film review followed by student revision and justification.   |
 
 
-
-| Version 3 output quality (1–5): ___. What improved vs. Version 2: | 
+| Version 3 - Output | Notes | 
 | :-- | :-- |
-|  <br>    |
-|  <br>    |
-|  <br>    |
+|  <br> Summary| Rubric becomes more aligned and pedagogically grounded. Revision criterion is significantly improved and more explicit about metacognition and justification quality. Stronger differentiation between performance levels across criteria.|
+|  <br>Quality Score | 5|
 
 
-
-| VERSION 4 - +Chain-of-thought instruction (write full verbatim Version 4 prompt): | 
+| VERSION 4 - Chain-of-thought prompt: | 
 | :-- |
 |   <br>   |
-|  <br>    |
-|  <br>    |
 
-
-
-| Version 4 output quality (1–5): ___. What improved vs. Version 3: | 
+| Version 4 - Output | Notes | 
 | :-- | :-- |
-|   <br>   |
-|  <br>    |
-|  <br>    |
+|  <br> Summary| |
+|  <br>Quality Score | 5|
 
-| 150-word reflective note - which technique produced the biggest jump? What remains unresolved? | 
-| :-- |
-|   <br>   |
-|  <br>    |
-|  <br>    |
+
+*Reflection:* Across the four iterations, the rubric evolved from a generic grading framework into a more pedagogically precise instrument aligned with GenAI-integrated film studies instruction. The zero-shot version produced a reasonable but surface-level structure, lacking specificity and measurable performance indicators. Adding a role specification significantly improved alignment by introducing pedagogical intent and encouraging attention to AI literacy and revision practices. The few-shot example produced the largest improvement by concretely modeling what “good” looks like, especially for the revision and justification criterion, which is central to the assignment’s learning goals. The final chain-of-thought prompt did not radically change content but improved organization and completeness, ensuring all criteria were balanced and appropriately framed for a freshman audience. Overall, the few-shot example produced the greatest single improvement because it anchored abstract expectations in an explicit exemplar, reducing ambiguity in how GenAI critique and revision should be assessed in student work.
 
 ***
 ## Task 3: Hallucination Detection Audit
