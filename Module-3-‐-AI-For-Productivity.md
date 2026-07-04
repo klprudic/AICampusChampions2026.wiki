@@ -112,13 +112,7 @@ Q4: _The paper found performance degradation for AI-assisted workers on outside-
 
 ***
 ## Task 4: Personal Gen AI Workflow Sketch
-BOX 1 — Task entry point: What triggers this workflow? What is the desired output?
-BOX 2 — Data inputs: What information goes in? Data sensitivity classification (Low/Med/High)
-BOX 3 — AI tool selected + rationale: Why this tool for this task? Is it institutionally approved?
-BOX 4 — Prompt strategy: What prompting approach (zero-shot, few-shot, CoT)? Role specification?
-BOX 5 — AI output review checkpoint: What specifically do you check? For accuracy? Tone? Bias? Completeness?
-BOX 6 — Human verification step: What human action confirms quality before the output is used?
-BOX 7 — Output + disclosure decision: Format, destination, and disclosure action (if any)
+!image
 
 *** 
 
