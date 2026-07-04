@@ -26,11 +26,11 @@ Q4: _What is one methodological limitation of this study that would affect your 
 **Key terms:**
 | Term | My Definition|
 | :-- | :-- |
-| **Randomized controlled trial (RCT)** | |
-| **Treatment effect** | |
-| **Skill compression** | |
-| **Task completion time** | |
-| **Output quality assessment** | |
+| **Randomized controlled trial (RCT)** |A study design where participants are randomly assigned to treatment or control groups to isolate the causal effect of an intervention. |
+| **Treatment effect** |The difference in outcomes between units that receive an intervention and those that do not, attributed to the intervention itself. |
+| **Skill compression** |The process by which repeated practice or automation reduces the time and cognitive effort required to perform a task. |
+| **Task completion time** |Task completion time is the total amount of time required for an individual or system to fully complete a specified task from start to finish. |
+| **Output quality assessment** |The evaluation of how accurate, complete, and useful a produced result is relative to defined standards or goals. |
 
 ***
 ## Notes from Reading 2
