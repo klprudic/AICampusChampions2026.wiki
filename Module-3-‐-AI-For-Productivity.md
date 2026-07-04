@@ -68,13 +68,13 @@ Q4: _The paper found performance degradation for AI-assisted workers on outside-
 ***
 ## Task 1: Professional Task Workflow
 
-| Task name | Frequency | Time/Instance | Cognitive demand (1-5) | AI integration potential (1-5) | Data sensitivity (1-5) | Top candidate? Y/N |
-| :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| <br> |  |  |  |  |  |  |
-| <br> |  |  |  |  |  |  |
-| <br> |  |  |  |  |  |  |
-| <br> |  |  |  |  |  |  |
-| <br> |  |  |  |  |  |  |
+| Task name | Frequency | Time/Instance | Cognitive Demand | AI Integration Potential | Data Sensitivity | Good Candidate |
+|---|---|---|---|---|---|---|
+| Undergraduate lecture preparation (e.g., ecology concepts, slides, examples) | Weekly | 2–4 hrs | 4 | 5 | 1 | Y |
+| Graduate student manuscript feedback (draft editing + conceptual review) | Weekly | 2–5 hrs | 5 | 4 | 4 | Y |
+| Grant writing (NSF, USDA, internal proposals) | Monthly–quarterly | 10–30 hrs | 5 | 4 | 5 | Y |
+| Student assignment grading (essays, reports, exams) | Weekly (in semester) | 3–8 hrs | 3 | 5 | 2 | Y |
+| Field/data analysis interpretation meetings (lab meetings, SDM outputs, results synthesis) | Weekly | 1–3 hrs | 5 | 3 | 5 | N |
 
 ***
 ## Task 2: Gen AI-Assisted Task Completion
