@@ -84,7 +84,7 @@ Q4: _Wei et al. (2022), from Module 2, argue that emergent reasoning capabilitie
 
 *Section 4:* The proposed remediation—switching the prediction label from healthcare costs to a combined index of health and cost—addressed the root cause of the disparity and successfully reduced the measured racial bias by 84%.
 
-<u>**Synthesis</u>:**
+<u>**Synthesis</u>:** Both cases share root causes in the automation of non-routine, creative tasks to resolve high-workload pressures, with GenAI primarily substituting for human effort during the drafting phase. This shift leverages GenAI’s ability to generate semi-coherent content without manual "rough-drafting," intended to increase individual productivity or speed up institutional backlogs. However, the harm mechanisms differ. In academic scenarios, harm is normative and indirect economic, involving the misrepresentation of personal authorship and privacy risks like FERPA and/or granting agency violations coupled with fines and student/staff/faculty departures. Conversely, the productivity study highlights direct economic harm, where AI potentially displaces human labor and erodes the wage premium of high-ability workers not directly tied to GenAI platforms. 
 
 ***
 ## Task 2: Personal Bias Audit
