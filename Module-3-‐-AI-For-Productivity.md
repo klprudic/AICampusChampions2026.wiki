@@ -79,23 +79,13 @@ Q4: _The paper found performance degradation for AI-assisted workers on outside-
 ***
 ## Task 2: Gen AI-Assisted Task Completion
 
-| Task description (specific — not 'email' but the exact type, audience, and purpose): |
-| :-- |
-|  <br>   |
-|  <br>   |
+| Task| Task Description | Tool | Data Sensitivity | Time on Task Human Only | Time on Task GenAI + Human | Prompt Number |Quality |
+|---|---|---|---|---|---|---|---|
+|Undergraduate Lecture Preparation|1 Lecture |Claude (4.8)|Low |480 minutes|180 minutes|37|5|
+|Undergraduate Lecture Worksheet|1 Worksheet|Claude (4.8)|Low |60 minutes|15 minutes|4|5|
+|Undergraduate Module Quiz|1 Quiz Bank|Claude (4.8)|Low |120 minutes|30 minutes|2|5|
+|Undergraduate Module Assignment|1 Instructions, Example, and Rubric |Claude (4.8)|Low |240 minutes|45 minutes|15|5|
 
-| Tool(s) used. Data sensitivity confirmed: Low / Medium: |
-| :-- |
-|  <br>   |
-
-
-| Normal time for this task (from memory): ___. Actual time this session: ___ |
-| :-- |
-|  <br>   |
-
- PROMPT SEQUENCE — add rows for each prompt used: |
-| :-- |
-|  <br>   |
 
 ***
 ## Task 3: Academic Integrity Scenario Analysis
