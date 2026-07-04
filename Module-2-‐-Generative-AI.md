@@ -91,20 +91,20 @@ chatGPT (GPT-5.3-mini model) performs within a mid-to-high accuracy band (≈60�
 | <br>Create a 4-criteria rubric for grading a freshman film studies assignment involving a GenAI-generated Gene Siskel-style film review followed by student revision and justification|
 
 | Version 1 output quality (1–5): ___. Two weaknesses I identified: | 
-| :-- |
+| :-- | :-- |
 |  <br>Summary|A basic rubric with four criteria: film analysis quality, creativity of Siskel-style voice imitation, quality of revision/edits, and writing mechanics/clarity. Each criterion includes brief performance descriptors (excellent, good, fair, poor).|
 |  <br>Quality Score|3|
 |  <br> Weaknesses|1) Criteria are too generic and not tightly aligned to GenAI-specific learning objectives (e.g., prompt use, critique of AI output). 2) Performance levels are underdeveloped and lack measurable or behavioral descriptors. |
 
 |VERSION 2 - +Role specification (written verbatim — included Version 1 plus new role addition): | 
-| :-- |
+| :-- | 
 |  <br>    |
 |  <br>    |
 |  <br>    |
 
 
 | Version 2 output quality (1–5): ___. What improved vs. Version 1: | 
-| :-- |
+| :-- | :-- |
 |   <br>   |
 |   <br>   |
 |  <br>    |
@@ -119,7 +119,7 @@ chatGPT (GPT-5.3-mini model) performs within a mid-to-high accuracy band (≈60�
 
 
 | Version 3 output quality (1–5): ___. What improved vs. Version 2: | 
-| :-- |
+| :-- | :-- |
 |  <br>    |
 |  <br>    |
 |  <br>    |
@@ -135,7 +135,7 @@ chatGPT (GPT-5.3-mini model) performs within a mid-to-high accuracy band (≈60�
 
 
 | Version 4 output quality (1–5): ___. What improved vs. Version 3: | 
-| :-- |
+| :-- | :-- |
 |   <br>   |
 |  <br>    |
 |  <br>    |
