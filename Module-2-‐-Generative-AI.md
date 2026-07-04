@@ -162,7 +162,8 @@ Q4: _What type of hallucination would you most need to guard against in the prof
 |Otter.ai / transcription AI | Audio → text | Freemium + paid | Lecture summaries, accessibility support, discussion capture for reflection assignments | Consent, classroom recording ethics
 |Datawrapper | Data visualization | Freemium | Student-friendly ecological data storytelling (e.g., climate impacts on species richness maps) | Oversimplification of ecological uncertainty
 
-*Map Draft*
+*GenAI Common Instructional Tools*
+![image](https://)
 
 *** 
 
