@@ -40,28 +40,28 @@ Q4: _What is the key limitation of the few-shot chain-of-thought approach identi
 
 Q1: _How does this paper formally define hallucination in Natural Language Generation? What is the relationship between 'faithfulness' and 'factuality' in their framework?_
 
-<u>Answer:</u>
+<u>Answer:</u> Hallucination is defined as generated text that is not supported by the input or external knowledge, and faithfulness refers to consistency with the source while factuality refers to correctness with respect to real-world truth, which can overlap but are not equivalent.
 
 Q2: _What is the difference between intrinsic and extrinsic hallucination? Give one example of each that could occur in an academic professional document._
 
-<u>Answer:</u>
+<u>Answer:</u> Intrinsic hallucination is when the model contradicts the given source (e.g., wrong method description), while extrinsic hallucination is when it adds unsupported content not found in the source (e.g., invented citation).
 
 Q3: _The paper identifies several causes of hallucination in the training process. Which cause do you think is hardest to mitigate through prompt engineering alone?_
 
-<u>Answer:</u>
+<u>Answer:</u> Hallucinations caused by gaps or errors in the model’s pretrained knowledge are hardest to fix with prompt engineering alone because prompts cannot reliably overwrite or correct learned internal representations.
 
 Q4: _What type of hallucination would you most need to guard against in the professional tasks you identified in your Module 1 reflection?_
 
-<u>Answer:</u>
+<u>Answer:</u> In my professional academic work, I most need to guard against extrinsic hallucinations that could introduce fabricated citations or unsupported empirical claims.
 
 **Key terms:**
-| Term | Your definition (in your own words) |
+| Term | My Definition |
 | :-- | :-- |
-| **Hallucinations (Natural Language Generation)** | |
-| **Intrinsic hallucination** | |
-| **Extrinsic hallucination** |  |
-| **Faithfulness** | |
-| **Factually grounding** | |
+| **Hallucinations (Natural Language Generation)** |Outputs produced by a generative AI system that are fluent and plausible but contain incorrect, fabricated, or unsupported information relative to reliable sources or the input context.|
+| **Intrinsic hallucination** |A falsification that arises when the model’s output contradicts or distorts the provided input text or source material. |
+| **Extrinsic hallucination** | A falsification in which the model introduces information not present in the input and not supported by external reliable sources. |
+| **Faithfulness** |The degree to which a model’s output accurately and consistently reflects the information contained in the input or trusted source material without adding or altering meaning.|
+| **Factually grounding** |The practice or property of anchoring generated content to verifiable external evidence or provided documents to reduce errors and improve reliability.|
 
 ***
 ## Task 1: Structured Tool Comparison
