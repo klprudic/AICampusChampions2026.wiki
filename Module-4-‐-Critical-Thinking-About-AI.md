@@ -64,6 +64,27 @@ Q4: _Wei et al. (2022), from Module 2, argue that emergent reasoning capabilitie
 
 ***
 ## Task 1: Structured Case Study Analysis
+<u>**Case Study 1 and Reading 1</u>:** [Buolamwini & Gebru 2018](https://proceedings.mlr.press/v81/buolamwini18a/buolamwini18a.pdf)
+
+*Section 1:* The researchers identified intersectional accuracy disparities by auditing commercial systems using a new, phenotypically balanced benchmark (PPB) labeled with the Fitzpatrick Skin Type scale, revealing a staggering 33.9% percentage gap between the error rates of darker-skinned females (up to 34.7%) and lighter-skinned males (as low as 0.8%).
+
+*Section 2:* Darker-skinned females were most harmed through the mechanism of frequent misidentification by automated facial analysis, which leads to severe institutional consequences such as wrongful criminal accusations and the erosion of civil liberties when these flawed tools are used by law enforcement.
+
+*Section 3:* The study evidences Representation bias through benchmarks that are over 80% white and 75% male, Measurement bias via the Fitzpatrick scale’s coarse and skewed categorization of darker skin, Aggregation bias by showing how high aggregate accuracy masks subgroup failures, Historical bias in camera sensors optimized for lighter skin, and Deployment bias in the unregulated institutional use of these error-prone systems.
+
+*Section 4:* While the researchers implemented a balanced benchmark (PPB) to address the root cause of representation bias, their broader proposal for intersectional subgroup reporting primarily addresses the symptom of non-transparency and requires companies to actively work on closing identified gaps to achieve true accountability
+
+<u>**Case Study 2 and Reading 3</u>:** [Obermeyer et al. 2019](https://nparikh.org/assets/pdf/sipa6545/week8-workforce-finance-medicine/health-medicine/obermeyer-racial-bias.pdf)
+
+*Section 1:* Researchers identified a significant racial bias by comparing algorithm risk scores to actual health status, finding that Black patients were 26.3% sicker (averaging 4.8 vs. 3.8 chronic illnesses) than White patients at the same predicted risk level.
+
+*Section 2:* Black patients were most harmed through the mechanism of cost-based prediction, which used healthcare spending as a proxy for illness and resulted in their systematic exclusion from "high-risk care management" programs that provide life-saving medical resources.
+
+*Section 3:* There were 3 root causes identified: systematic bias, measurement bias, and deployment bias. Historic processes created a wedge between health needs and care utilization, resulting in lower spending on Black patients even when they are equally sick; the algorithm utilized healthcare costs as a convenient but flawed proxy for "ground truth" health needs, incorrectly assuming that spending is an objective measure of illness across racial groups; and the cost-prediction approach is an industry-wide standard applied to 200 million people annually, institutionalizing the denial of specialized care to Black populations through widespread automated screening, respectively.
+
+*Section 4:* The proposed remediation—switching the prediction label from healthcare costs to a combined index of health and cost—addressed the root cause of the disparity and successfully reduced the measured racial bias by 84%.
+
+<u>**Synthesis</u>:**
 
 ***
 ## Task 2: Personal Bias Audit
