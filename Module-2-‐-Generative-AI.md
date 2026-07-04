@@ -75,7 +75,7 @@ Q4: _What type of hallucination would you most need to guard against in the prof
 | <br>Professional Writing | chatGPT (GPT-5.3-mini model) | 174-word polished email declining speaking invitation due to scheduling conflict; warm tone, professional structure, and clear invitation for future opportunities. | 5 | 5 | 5 | Claude (4.8) | Slightly more concise and rhetorically refined decline email with improved flow and reduced redundancy while maintaining warmth. | 5 | 5 | 5 |
 | <br>Balanced Argument | chatGPT (GPT-5.3-mini model) | Two-sided argument is balanced but somewhat generic; pros and cons are clear but lack deeper institutional or enforcement complexity. | 4 | 5 | 5 | Claude (4.8) | More nuanced two-sided argument including enforcement feasibility, compliance burden, and academic integrity implications. | 5 | 5 | 5 |
 
-chatGPT (GPT-5.3-mini model) performs within a mid-to-high accuracy band (≈60–85%), with strongest performance in professional writing and weakest performance in programming tasks. Claude (4.8) consistently produces more reliable outputs across all categories, particularly in code correctness and nuance in reasoning-heavy summaries. The largest performance gap emerges in structured computational tasks, while differences in writing quality are comparatively small for these specific prompts.
+*Reflection:* chatGPT (GPT-5.3-mini model) performs within a mid-to-high accuracy band (≈60–85%), with strongest performance in professional writing and weakest performance in programming tasks. Claude (4.8) consistently produces more reliable outputs across all categories, particularly in code correctness and nuance in reasoning-heavy summaries. The largest performance gap emerges in structured computational tasks, while differences in writing quality are comparatively small for these specific prompts.
 
 ***
 ## Task 2: Prompt Engineering Lab
@@ -92,7 +92,7 @@ chatGPT (GPT-5.3-mini model) performs within a mid-to-high accuracy band (≈60�
 
 | Version 1 - Output | Notes | 
 | :-- | :-- |
-|  <br>Summary|A basic rubric with four criteria: film analysis quality, creativity of Siskel-style voice imitation, quality of revision/edits, and writing mechanics/clarity. Each criterion includes brief performance descriptors (excellent, good, fair, poor).|
+|  <br>Summary|A basic rubric with four criteria: film analysis quality, creativity of professional, well-known film critic voice imitation, quality of revision/edits, and writing mechanics/clarity. Each criterion includes brief performance descriptors (excellent, good, fair, poor).|
 |  <br>Quality Score|3|
 |  <br> Weaknesses|1) Criteria are too generic and not tightly aligned to GenAI-specific learning objectives (e.g., prompt use, critique of AI output). 2) Performance levels are underdeveloped and lack measurable or behavioral descriptors. |
 
@@ -100,8 +100,7 @@ chatGPT (GPT-5.3-mini model) performs within a mid-to-high accuracy band (≈60�
 | :-- | 
 |  <br> You are an experienced curriculum designer at a research-intensive university who specializes in media literacy and generative AI pedagogy. Create a 4-criteria rubric for grading a freshman film studies assignment involving a GenAI-generated Gene Siskel-style film review followed by student revision and justification.|
 
-
-| | Version 2 - Output | Notes | 
+| VERSION 2 - Output | Notes | 
 | :-- | :-- |
 |   <br> Summary  | Rubric becomes more structured, explicitly adding criteria for “AI engagement and critique” alongside analysis, voice imitation, and revision quality. Descriptors become more precise, referencing observable student behaviors (e.g., “identifies limitations of AI output”).|
 |   <br> Quality Score |4|
@@ -109,10 +108,10 @@ chatGPT (GPT-5.3-mini model) performs within a mid-to-high accuracy band (≈60�
 
 | VERSION 3 - Few-shot example: | 
 | :-- |
-|  <br> You are an experienced curriculum designer at a research-intensive university who specializes in media literacy and generative AI pedagogy. Example of a strong rubric criterion: AI Reflection & Revision Quality: Excellent work clearly identifies specific strengths and weaknesses of the GenAI output, provides evidence-based revisions, and explains why changes improve accuracy, tone, or interpretive depth. Create a 4-criteria rubric for grading a freshman film studies assignment involving a GenAI-generated Gene Siskel-style film review followed by student revision and justification.   |
+|  <br> You are an experienced curriculum designer at a research-intensive university who specializes in media literacy and generative AI pedagogy. Example of a strong rubric criterion: AI Reflection & Revision Quality: Excellent work clearly identifies specific strengths and weaknesses of the GenAI output, provides evidence-based revisions, and explains why changes improve accuracy, tone, or interpretive depth. Create a 4-criteria rubric for grading a freshman film studies assignment involving a GenAI-generated professional film critic film review followed by student revision and justification.   |
 
 
-| Version 3 - Output | Notes | 
+| VERSION 3 - Output | Notes | 
 | :-- | :-- |
 |  <br> Summary| Rubric becomes more aligned and pedagogically grounded. Revision criterion is significantly improved and more explicit about metacognition and justification quality. Stronger differentiation between performance levels across criteria.|
 |  <br>Quality Score | 5|
@@ -120,11 +119,11 @@ chatGPT (GPT-5.3-mini model) performs within a mid-to-high accuracy band (≈60�
 
 | VERSION 4 - Chain-of-thought prompt: | 
 | :-- |
-|   <br>   |
+|   <br> You are an experienced curriculum designer at a research-intensive university who specializes in media literacy and generative AI pedagogy.Before writing, think step by step through: (1) Who is the audience? (2) What is the single most important point? (3) What tone is appropriate? Then produce a 4-criteria rubric for grading a freshman film studies assignment involving a GenAI-generated professional film critic-style film review followed by student revision and justification.|
 
-| Version 4 - Output | Notes | 
+| VERSION 4 - Output | Notes | 
 | :-- | :-- |
-|  <br> Summary| |
+|  <br> Summary|Final rubric is highly structured, clearly aligned to freshman-level expectations, and integrates GenAI literacy explicitly. It balances film analysis, voice/style execution, critical evaluation of AI output, and revision justification with clear performance bands. |
 |  <br>Quality Score | 5|
 
 
