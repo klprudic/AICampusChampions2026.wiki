@@ -8,19 +8,19 @@
 
 Q1: _What type of tasks were used in the Noy & Zhang experiment? Are these tasks representative of the most cognitively demanding work in your professional role?_
 
-<u>Answer:</u>
+<u>Answer:</u> The Noy & Zhang experiment utilized short, self-contained mid-level professional writing tasks such as press releases and short reports. They do not represent the most cognitively demanding aspects of my job as an R1 professor because they lack the highly specialized, context-specific knowledge necessary for complex research creation, design, and synthesis
 
 Q2: _The study found that AI 'compressed' the skill distribution — lower-skilled workers improved more. What are the institutional implications of this finding for how AI tools are deployed in higher education staff contexts?_
 
-<u>Answer:</u>
+<u>Answer:</u> The finding that AI compresses the skill distribution suggests that higher education institutions could deploy these tools to effectively equalize staff performance by enabling junior or lower-skilled employees to reach professional quality standards more rapidly,but they will have to be heavily supervised by more knowledgeable experts. The mistakes are more at the expert level, not the foundational level and can lead to serious snafus.  
 
 Q3: _The paper found quality improvements in addition to time savings. What metric was used to assess 'quality,' and is that metric applicable to the documents you produce?_
 
-<u>Answer:</u>
+<u>Answer:</u> To judge work quality, independent experts in each field gave assignments a grade from 1 to 7 based on the writing and original ideas—much like how professors review scientific papers—though this simple scoring does not fully reflect the nuanced, specialized knowledge required for most university research, particularly around filling knowledge gaps and synthesis to past and current work.
 
 Q4: _What is one methodological limitation of this study that would affect your confidence in applying its findings to your specific work context?_
 
-<u>Answer:</u>
+<u>Answer:</u>The study’s primary methodological limitation is its use of short, self-contained tasks that lack context-specific knowledge, which the authors admit may inflate productivity estimates and fail to account for the specialized expertise and unique institutional processes required for my daily workflow. 
 
 
 **Key terms:**
@@ -40,19 +40,19 @@ Q4: _What is one methodological limitation of this study that would affect your 
 
 Q1: _What is the 'jagged frontier' and why is it 'jagged' rather than a smooth capability boundary?_
 
-<u>Answer:</u>
+<u>Answer:</u> This research demonstrates that while AI significantly boosts professional productivity and work quality for many tasks, it operates within a jagged technological frontier where it can simultaneously degrade performance on complex problems, especially when its persuasive writing style leads users to overlook inaccurate results
 
 Q2: _How did the authors identify which tasks were 'inside' vs. 'outside' the frontier experimentally? What implications does this classification method have for practitioners who cannot run experiments?_
 
-<u>Answer:</u>
+<u>Answer:</u> The authors identified tasks through iterative pretesting to confirm where AI could independently produce high-quality results versus where it struggled without human intervention, implying that practitioners lacking experimental resources must rely on diligent workflow examination, trial and error, and shared heuristics to navigate this unpredictable and often opaque boundary.
 
 Q3: _What does the 'centaur' collaboration style mean in this paper? What does the 'cyborg' style mean? Which is more appropriate for a professional task you would like to automate with GenAI?_
 
-<u>Answer:</u>
+<u>Answer:</u> The *centaur* refers to a modular division of labor between human and AI for separate sub-tasks, whereas the *cyborg* style involves deeply integrating AI into every step of a continuous workflow. Both styles are useful for my daily workflows in instruction, research, and outreach. This dichotomy is didactically helpful, but practically silly. It sounds like something a 20 year old tech-bro in marcom is using to get venture capitalists to part with their money.   
 
-Q4: _The paper found performance degradation for AI-assisted workers on outside- frontier tasks. What cognitive mechanism do the authors propose to explain this? Do you find the explanation convincing?_
+Q4: _The paper found performance degradation for AI-assisted workers on outside-frontier tasks. What cognitive mechanism do the authors propose to explain this? Do you find the explanation convincing?_
 
-<u>Answer:</u>
+<u>Answer:</u> The authors propose the cognitive mechanism of automation bias impacted accuracy significantly (~20% decline in accuracy) related to normal, albeit medium complexity tasks. So experts who relied on GenAI, were faster (one metric of productivity) and more coherent (a metric of productivity) but often incorrect (ooh this is usually the most important measure of productivity in high value tasks). Certainly a speed-accuracy trade off with GenAI in outside-frontier tasks.  
 
 
 **Key terms:**
