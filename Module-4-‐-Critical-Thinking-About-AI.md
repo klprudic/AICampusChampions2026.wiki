@@ -112,10 +112,14 @@ Q4: _Wei et al. (2022), from Module 2, argue that emergent reasoning capabilitie
 
 | Annotation Type | Quote | Section | Argument Type | Description |
 | :-- | :-- |:-- |:-- |:-- |
-| Compelling | | | | |
-| Compelling | | | | |
-| Compelling | | | | |
-| Challenge | | | | |
+
+| Compelling |Developers provide no guidance for AI use |1|Documentation |This argument is useful because it identifies a lack of accountability where developers shift the burden of safe and effective tool use onto the end-user through trial-and-error |
+
+| Compelling |Subjective metrics may contain latent evaluation bias  |6 |Bias Encoding |It warns that the very metrics used to measure AI performance—such as subjective human rubrics can themselves contain hidden biases that skew our understanding of system fairness.|
+
+| Compelling |GenAI could substitute labor and reduce earnings|Labor & Power |6 |This is an important consideration because it addresses the systemic risk of worker displacement and financial loss in labor markets as AI capabilities continue to expand |
+
+| Challenge |Experts are never fooled by AI content |5| Epistemic & Comprehension | |
 
 <u>**Synthesis</u>:**
 
