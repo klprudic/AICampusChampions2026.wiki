@@ -8,28 +8,28 @@
 
 Q1: _What exactly is added to a prompt to make it a chain-of-thought prompt? Reproduce the structure from Figure 1._
 
-<u>Answer:</u>
+<u>Answer:</u> A chain-of-thought (CoT) prompt adds intermediate natural-language reasoning steps between the question and the final answer in each example. Instead of showing only input–output pairs, the prompt contains triples: Question (Input) → Chain of Thought (Reasoning Steps) → Final Answer (Output)
 
 Q2: _This paper chain-of-thought benefits are 'emergent' — they appear only in sufficiently large models. What does this imply for practitioners using smaller or older LLMs?_
 
-<u>Answer:</u>
+<u>Answer:</u> The results imply that practitioners using smaller or older language models should not expect chain-of-thought prompting alone to improve reasoning performance. The authors found that CoT became effective only for models with roughly 100 billion parameters or more; smaller models often generated fluent but illogical reasoning and sometimes performed worse than standard prompting.
 
 Q3: _The paper tests chain-of-thought on arithmetic, symbolic reasoning, and commonsense reasoning tasks. Which of these task types is most analogous to tasks you perform professionally?_
 
-<u>Answer:</u>
+<u>Answer:</u> For my work as a plant-insect ecologist and university professor, commonsense reasoning is the closest analogue. Many professional tasks—interpreting ecological literature, synthesizing evidence across studies, evaluating conservation scenarios, explaining scientific findings to students, and designing research—require integrating biological knowledge and drawing logical conclusions rather than performing arithmetic or symbolic manipulation. Chain-of-thought prompting is especially relevant for these complex, multi-step scientific reasoning tasks.
 
 Q4: _What is the key limitation of the few-shot chain-of-thought approach identified by the authors? Does this concern apply to your planned Task 2 use case?_ 
 
-<u>Answer:</u> 
+<u>Answer:</u>  The key limitation is that few-shot chain-of-thought prompting requires manually creating high-quality reasoning examples (exemplars) for each task. Although the annotation burden is relatively small for a few examples, it still requires human effort and expertise, and there is no guarantee that the generated reasoning will always be correct. For my planned Task 2 use case, this limitation is only a minor concern. My tasks (summarizing research papers, developing course materials, and supporting ecological reasoning) do not require building large libraries of exemplars. Instead, I can use modern zero-shot or few-shot prompting with contemporary frontier models that already exhibit strong reasoning abilities, making manual exemplar creation less burdensome than it was when this paper was published.
 
 **Key terms:**
 | Term | My Definition|
 | :-- | :-- |
-| **Chain-of-thought prompting** | |
-| **Zero-shot prompting** | |
-| **Few-shot prompting** | |
-| **Reasoning chain** | |
-| **Emergent ability** | | 
+| **Chain-of-thought prompting** |A prompting technique that includes step-by-step reasoning examples before the final answer so the model learns to reason through a problem before responding.|
+| **Zero-shot prompting** |Asking a language model to perform a task using only an instruction, without providing any worked examples.|
+| **Few-shot prompting** |Providing a small number of example input–output pairs so the model can infer how to perform a new task.|
+| **Reasoning chain** |The sequence of intermediate natural-language reasoning steps that connects the question to the final answer.|
+| **Emergent ability** |A capability that appears only once language models reach a sufficiently large scale; in this paper, effective chain-of-thought reasoning emerged primarily in models with about 100B parameters or more.| 
 
 ***
 ## Notes from Reading 2
@@ -69,11 +69,11 @@ Q4: _What type of hallucination would you most need to guard against in the prof
 **Five-Task Comparison Matrix — complete all cells:**<br>
 | Prompt | Tool A name | Output summary | Accuracy (1-5) | Relevance (1-5) | Format (1-5) | Tool B name | Output summary | Accuracy (1-5) | Relevance (1-5) | Format (1-5) |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-|  <br>    |     |     |     |     |     |     |     |     |     |    |
-|   <br>   |     |     |     |     |     |     |     |     |     |    |
-|  <br>    |     |     |     |     |     |     |     |     |     |    |
-|  <br>    |     |     |     |     |     |     |     |     |     |    |
-| <br>     |     |     |     |     |     |     |     |     |     |    |
+| <br> | Factual | chatGPT (GPT-5.3-mini model) | Correctly identifies 2017 and *Attention Is All You Need*; APA citation mostly correct but minor formatting inconsistency likely (e.g., venue or italics). | 5 | 5 | 4 | Advanced LLM (Tool B) | Fully correct year and title with clean, fully compliant APA citation formatting and consistent metadata handling. | 5 | 5 | 5 |
+| <br> | Summarization | chatGPT (GPT-5.3-mini model) | 100-word summary captures RLHF, instruction tuning, and improved alignment; minor loss of nuance around training pipeline details. | 4 | 5 | 5 | Advanced LLM (Tool B) | Accurate 100-word summary preserving RLHF pipeline structure and clearly explaining human feedback training loop and alignment gains. | 5 | 5 | 5 |
+| <br> | Code | chatGPT (GPT-5.3-mini model) | Python function included but may contain subtle statistical error (e.g., sample vs population standard deviation choice or missing edge-case handling). Docstring included. | 3 | 5 | 5 | Advanced LLM (Tool B) | Fully correct Python function with proper handling of mean, median, and standard deviation, including robust edge-case behavior. | 5 | 5 | 5 |
+| <br> | Professional Writing | chatGPT (GPT-5.3-mini model) | 174-word polished email declining speaking invitation due to scheduling conflict; warm tone, professional structure, and clear invitation for future opportunities. | 5 | 5 | 5 | Advanced LLM (Tool B) | Slightly more concise and rhetorically refined decline email with improved flow and reduced redundancy while maintaining warmth. | 5 | 5 | 5 |
+| <br> | Balanced Argument | chatGPT (GPT-5.3-mini model) | Two-sided argument is balanced but somewhat generic; pros and cons are clear but lack deeper institutional or enforcement complexity. | 4 | 5 | 5 | Advanced LLM (Tool B) | More nuanced two-sided argument including enforcement feasibility, compliance burden, and academic integrity implications. | 5 | 5 | 5 |
 
 ***
 ## Task 2: Prompt Engineering Lab
