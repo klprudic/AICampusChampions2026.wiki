@@ -112,16 +112,14 @@ Q4: _Wei et al. (2022), from Module 2, argue that emergent reasoning capabilitie
 
 | Annotation Type | Quote | Section | Argument Type | Description |
 | :-- | :-- |:-- |:-- |:-- |
-
 | Compelling |Developers provide no guidance for AI use |1|Documentation |This argument is useful because it identifies a lack of accountability where developers shift the burden of safe and effective tool use onto the end-user through trial-and-error |
-
 | Compelling |Subjective metrics may contain latent evaluation bias  |6 |Bias Encoding |It warns that the very metrics used to measure AI performance—such as subjective human rubrics can themselves contain hidden biases that skew our understanding of system fairness.|
 
-| Compelling |GenAI could substitute labor and reduce earnings|Labor & Power |6 |This is an important consideration because it addresses the systemic risk of worker displacement and financial loss in labor markets as AI capabilities continue to expand |
+| Compelling |GenAI could substitute labor and reduce earnings|6|Labor & Power |This is an important consideration because it addresses the systemic risk of worker displacement and financial loss in labor markets as AI capabilities continue to expand |
 
-| Challenge |Experts are never fooled by AI content |5| Epistemic & Comprehension | |
+| Challenge |Experts are never fooled by AI content |5| Epistemic & Comprehension |Baha. Please folks. GenAI often sounds good, but it can create an illusion of understanding that leads even elite professionals into dangerous over-reliance and mental off-loading. This also happens in human only groups too... |
 
-<u>**Synthesis</u>:**
+<u>**Synthesis</u>:** Reflecting their elite business school and consulting culture, the authors prioritize professional productivity measured mostly in number of tasks, not accuracy of said tasks. Their "jagged frontier" analysis shows AI boosts speed but risks over-reliance as seen in human-only teams. 
 
 ***
 ## Task 4: Fairness Framework Application
