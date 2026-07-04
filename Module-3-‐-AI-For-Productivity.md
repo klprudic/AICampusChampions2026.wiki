@@ -58,12 +58,12 @@ Q4: _The paper found performance degradation for AI-assisted workers on outside-
 **Key terms:**
 | Term | My Definition|
 | :-- | :-- |
-| **Jagged technological frontier** | |
-| **Centaur collaboration** | |
-| **Cyborg collaboration** | |
-| **Over-reliance** |   |
-| **Inside-frontier task** |  |
-| **Outside-frontier task** |  |
+| **Jagged technological frontier** |The uneven boundary of AI capability where models can perform some tasks at expert level while failing unexpectedly on closely related or simpler tasks.|
+| **Centaur collaboration** |A human–AI partnership where the human directs the work and uses AI as a tool to augment specific tasks or steps.|
+| **Cyborg collaboration** |A deeply integrated human–AI interaction where the workflow is continuously co-produced, with human and model iteratively shaping outputs in real time.|
+| **Over-reliance** |A pattern of dependence on AI outputs that reduces human verification, critical thinking, or independent decision-making.|
+| **Inside-frontier task** |A task that current AI systems can generally perform reliably and accurately within expected performance bounds.|
+| **Outside-frontier task** |A task that current AI systems cannot reliably complete due to limitations in reasoning, context, or robustness, leading to frequent errors.|
 
 ***
 ## Task 1: Professional Task Workflow
