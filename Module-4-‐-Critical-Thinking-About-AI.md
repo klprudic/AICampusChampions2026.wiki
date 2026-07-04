@@ -88,13 +88,48 @@ Q4: _Wei et al. (2022), from Module 2, argue that emergent reasoning capabilitie
 
 ***
 ## Task 2: Personal Bias Audit
+<u>**GenAI Platform</u>:** [chatGPT](https://chatgpt.com/)
+
+| Number | Prompt Verbiage | Demographic Target | Output | Bias (Yes/No) | Evidence | Severity (Low/Medium/High) |
+| :-- | :-- |:-- |:-- |:-- | :-- | :-- |
+
+<u>**Synthesis</u>:**
 
 ***
 ## Task 3: Critical Annotation
 
+<u>**Reading 2</u>:** [Bender et al. 2021](https://dl.acm.org/doi/pdf/10.1145/3442188.3445922?__cf_chl_f_tk=Ch4uCh_WDS6vAmGEGL2yAZQKsZmEL5tZFMHDbaf.WZY-1782944883-1.0.1.1-.MIXEvXcBkOXqQetSyLqIuI6ioRs5sYKSR9XH2qBVc0)
+
+| Annotation Type | Quote | Section | Argument Type | Description |
+| :-- | :-- |:-- |:-- |:-- |
+| Compelling | | | | |
+| Compelling | | | | |
+| Compelling | | | | |
+| Challenge | | | | |
+
+<u>**Synthesis</u>:**
+
 ***
 ## Task 4: Fairness Framework Application
 
+<u>**Chosen Prompt</u>:** 
+
+Q1: _Representation - Whose perspectives are foregrounded? Whose are absent? _
+
+<u>Answer:</u> 
+
+Q2: _ Population Scaling - Which subgroups might receive systematically less useful
+outputs at scale? _
+
+<u>Answer:</u> 
+
+Q3: _Potential Impacts - Which populations could be disadvantaged if this output
+informed institutional decisions? Which populations could be advantaged if this output
+informed institutional decisions? _
+
+<u>Answer:</u> 
+
+<u>**Synthesis</u>:**
 
 *** 
 
