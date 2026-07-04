@@ -112,7 +112,7 @@ Q4: _The paper found performance degradation for AI-assisted workers on outside-
 
 ***
 ## Task 4: Personal Gen AI Workflow Sketch
-!image
+![image](https://github.com/klprudic/AICampusChampions2026/blob/main/Images/PersonalGenAIWorkflow.png)
 
 *** 
 
