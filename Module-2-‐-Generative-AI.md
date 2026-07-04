@@ -149,11 +149,20 @@ Q4: _What type of hallucination would you most need to guard against in the prof
 **Tool Annotation Table:**<br>
 | Tool name | Modality | Access status | Best use case for my role | Key institutional concern |
 | :-- | :-- | :-- | :-- | :-- |
-| <br> |  |  |  |  |
-| <br> |  |  |  |  |
-| <br> |  |  |  |  |
-| <br> |  |  |  |  |
+|ChatGPT (GPT-5-class) | Text, code, multimodal | Freemium / institutional licensing possible | Designing GenAI-based assignments (e.g., Siskel-style film review), rubric creation, hallucination audits, ecological storytelling prompts | FERPA risks, hallucinated “facts,” student overreliance
+|Claude (Anthropic 4.8) | Text, long-context reasoning | Freemium + paid | Syllabus redesign, long-form assignment scaffolding, policy drafting for GenAI use in Gen Ed courses | Data governance, opacity of training data
+|Gemini (Google Workspace AI) | Text, multimodal, Docs/Slides integration | Freemium / institutional Workspace | Embedded course material creation, lecture slide generation, collaborative student assignments | Cloud data retention, student data exposure
+|Microsoft Copilot (M365) | Text, productivity AI | Institutionally licensed (often) | Email drafting, administrative workflows, syllabus revisions, grading comment templates | Institutional data leakage via Microsoft Graph
+|Perplexity AI | Text + retrieval search | Freemium | Fact-checking student-generated film claims, verifying hallucinations in assignments | Source reliability, citation transparency
+|NotebookLM (Google) | Text + grounded document reasoning | Freemium / Google account | Course-specific “closed knowledge system” for WFSC 140 readings, student film analysis packets, bounded hallucination-free study guides | Data privacy, source upload governance, intellectual property of course materials
+|Tableau / Power BI / Flourish (Data Viz tools) | Data visualization | Freemium / institutional licenses (varies) | Teaching biodiversity trends, species distribution outputs, climate shift visualizations for swallowtail butterfly research | Misleading visual framing, data literacy gaps in students
+|Adobe Firefly | Image + generative design | Paid / Adobe EDU licensing | Creating ethically safer generative visuals for ecology/film assignments; demonstrating synthetic media bias | IP ambiguity, model training transparency
+|Adobe Express | Visual + multimedia design | Freemium / EDU tiers | Student film review posters, visual storytelling assignments, Gen Ed media projects | Accessibility compliance, template over-reliance
+|Runway ML | Video generation/editing | Paid tiers | Teaching synthetic film creation and media manipulation literacy in film studies context | Deepfake ethics, copyright, misinformation
+|Otter.ai / transcription AI | Audio → text | Freemium + paid | Lecture summaries, accessibility support, discussion capture for reflection assignments | Consent, classroom recording ethics
+|Datawrapper | Data visualization | Freemium | Student-friendly ecological data storytelling (e.g., climate impacts on species richness maps) | Oversimplification of ecological uncertainty
 
+*Map Draft*
 
 *** 
 
