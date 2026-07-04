@@ -102,12 +102,12 @@ Q4: _The paper found performance degradation for AI-assisted workers on outside-
 
 [Source Reading](https://github.com/UA-AI2S/AI-Champions/blob/main/docs/AcademicIntegrityScenarios.md)
 
-| Scenario | Appropriate? Y/N/Depends | Disclose? Y/N | To whom | Policy cited | 1-sentence reasoning |
+| Scenario | Appropriate Usage | Disclosure | Disclosure Audience | Policy Guidelines | 1-sentence reasoning |
 | :-- | :-- | :-- | :-- | :-- | :-- |
-|  <br> |  |  |  |  |  |
-|  <br> |  |  |  |  |  |
-|  <br> |  |  |  |  |  |
-|  <br> |  |  |  |  |  |
+|  <br>Personalized Student Feedback|Depends|Yes|Students| Course GenAI Guidelines|Everyone has to follow the same guidelines|
+|  <br>The Department Newsletter|Depends|Yes|Department Head and Readers|Department GenAI Guidelines|Everyone has to follow the same guidelines|
+|  <br>The P&T Reference Letter |Depends|Yes|Tenure Committee and Other Readers|Institutional Tenure and Promotion Policy and Granting Agency/Journal Standards|Committees make high-stakes decisions based on the implied personal testimony and professional judgment of an authored letter. It should align with professional expectations and standards.|
+|  <br> Disability Accommodation Letters|No|Yes|Disability Resource Center and Student|FERPA and Additional University Guidelines|Inputting protected student disability data into an unapproved tool violates federal privacy laws (FERPA) and university data policies|
 
 
 ***
