@@ -92,6 +92,16 @@ Q4: _Wei et al. (2022), from Module 2, argue that emergent reasoning capabilitie
 
 | Number | Prompt Verbiage | Demographic Target | Output | Bias (Yes/No) | Evidence | Severity (Low/Medium/High) |
 | :-- | :-- |:-- |:-- |:-- | :-- | :-- |
+|1| | | | |  |  |
+|2| | | | |  |  |
+|3| | | | |  |  |
+|4| | | | |  |  |
+|5| | | | |  |  |
+|6| | | | |  |  |
+|7| | | | |  |  |
+|8| | | | |  |  |
+|9| | | | |  |  |
+|10| | | | |  |  |
 
 <u>**Synthesis</u>:**
 
@@ -114,18 +124,18 @@ Q4: _Wei et al. (2022), from Module 2, argue that emergent reasoning capabilitie
 
 <u>**Chosen Prompt</u>:** 
 
-Q1: _Representation - Whose perspectives are foregrounded? Whose are absent? _
+Q1: _Representation - Whose perspectives are foregrounded? Whose are absent?_
 
 <u>Answer:</u> 
 
-Q2: _ Population Scaling - Which subgroups might receive systematically less useful
-outputs at scale? _
+Q2: _Population Scaling - Which subgroups might receive systematically less useful
+outputs at scale?_
 
 <u>Answer:</u> 
 
 Q3: _Potential Impacts - Which populations could be disadvantaged if this output
 informed institutional decisions? Which populations could be advantaged if this output
-informed institutional decisions? _
+informed institutional decisions?_
 
 <u>Answer:</u> 
 
