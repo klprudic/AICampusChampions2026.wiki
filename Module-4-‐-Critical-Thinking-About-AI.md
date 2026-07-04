@@ -39,28 +39,28 @@ Q4: _If a university deployed a facial recognition system for building access ma
 
 Q1: _What is the 'stochastic parrot' metaphor and what precise claim does it make about the relationship between LLM-generated text and meaning or understanding? Do you find this framing accurate, overstated, or understated?_
 
-<u>Answer:</u>
+<u>Answer:</u> The "stochastic parrot" metaphor claims LLMs haphazardly stitch linguistic forms by probability without grounding in meaning or true understanding. Its status as overstated or understated remains an external debate, I suspect it can be either or both depending on circumstances.
 
 Q2: _Section 6.2 argues that LLM training on internet text encodes and amplifies existing social biases because internet text over-represents certain demographics and viewpoints. How does this argument connect to the Gender Shades findings from Reading 1?_
 
-<u>Answer:</u>
+<u>Answer:</u> Section 6.2 explains that internet data over-represents hegemonic viewpoints, providing the sociotechnical cause for the extreme intersectional accuracy disparities measured in the Gender Shades study. This connection demonstrates how representation bias in training data leads to systematic technical failures for those at the intersection of multiple marginalized identities, specifically darker-skinned females.
 
 Q3: _The paper was published at FAccT 2021 and generated significant controversy, partly because it led to a researcher's departure from Google. Does the paper's institutional context (two of its four authors were at Google; one was asked to retract or remove her name) affect how you read its arguments? Why or why not?_
 
-<u>Answer:</u>
+<u>Answer:</u>No, not at all. I do think companies, particularly CEOs, who are not in the trenches of making, deploying, validating, or curating LLMs ultimately have to manage the socioeconomic aspects of their products. This was not an easy message for many folks to hear let alone address as it represents long-standing structural problems across many governments and economic systems.    
 
 Q4: _Wei et al. (2022), from Module 2, argue that emergent reasoning capabilities in LLMs suggest something beyond pure pattern-matching. Does this finding challenge, complement, or leave unaddressed the Bender et al. 'stochastic parrot' claim? Explain your reasoning._
 
-<u>Answer:</u>
+<u>Answer:</u> Wei et al.’s findings on emergent reasoning directly challenge the "stochastic parrot" claim by suggesting that extreme scale enables internal logic beyond pure pattern-matching, while Bender et al. contend that such models only manipulate linguistic form and any perceived understanding is a human-imputed illusion. Both are probably right depending on context and task. I suspect given the training data, the Bender et al. paper may be more frequent than we all feel comfortable with. 
 
 **Key terms:**
 | Term | My Definition|
 | :-- | :-- |
-| **Stochastic Parrot** | |
-| **Bias Encoding in Training Data** | |
-| **Representation Bias** | |
-| **Misdirected Research Efforts** | |
-| **Coherence Without Comprehension** | |
+| **Stochastic Parrot** |A large language model characterized as a system for haphazardly stitching together linguistic forms observed in its training data based on probabilistic patterns, but without any grounding in meaning or communicative intent. |
+| **Bias Encoding in Training Data** |The process where large, uncurated internet datasets capture and amplify social prejudices such as white supremacist, misogynistic, and ableist viewpoints which the model then learns as statistical associations.|
+| **Representation Bias** |A skew in datasets where privileged demographics and hegemonic viewpoints are over-represented while the voices of marginalized groups are minimized or filtered out, leading models to prioritize dominant social perspectives.|
+| **Misdirected Research Efforts** |The opportunity cost of focusing resources on achieving high scores on leaderboards that can be "cheated" through pattern matching instead of developing technologies that facilitate true machine language understanding.|
+| **Coherence Without Comprehension** |An illusion created when human observers impute meaning and logic into fluent AI-generated text, despite the model lacking a world model or any actual understanding of the symbols it manipulates. |
 
 ***
 ## Task 1: Structured Case Study Analysis
