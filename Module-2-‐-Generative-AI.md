@@ -134,7 +134,8 @@ Q4: _What type of hallucination would you most need to guard against in the prof
 
 **Hallucination Audit Log:**<br>
 
-| Text | Claim (verbatim or paraphrased) | Accurate? Y/N/Uncertain | Verification Source | Hallucination type | Severity Low/Med/High | | :-- | :-- | :-- | :-- | :-- | :-- |
+| Text | Claim | Accuracy | Verification Source | Hallucination type | Severity Low/Med/High |
+| :-- | :-- | :-- | :-- | :-- | :-- |
 |<br> The film *Jurassic Park* (1992) was directed by George Lucas. | Director attribution claim | N | IMDb; Britannica film entry | Factual | High |
 |<br> The movie grossed over $1 billion in its opening weekend.| Box office performance claim | N | Box Office Mojo | Extrinsic/Statistical | High |
 |<br> Critics in 1993 generally agreed it was Spielberg’s weakest film. | Critical consensus claim | Uncertain | Rotten Tomatoes archives; contemporary reviews | Relational/Causal | Medium |
