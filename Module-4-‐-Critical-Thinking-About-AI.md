@@ -8,29 +8,28 @@
 
 Q1: _Buolamwini & Gebru use the Fitzpatrick skin type scale as a measurement instrument. What are its limitations for this study? How does measurement instrument choice become a source of bias in the study itself — and what does that imply for how we interpret the findings?_
 
-<u>Answer:</u>
+<u>Answer:</u>The Fitzpatrick scale is limited by its skew toward lighter skin and coarse categorization of darker tones, which introduces a measurement bias that may understate disparities within the "sepia spectrum"; consequently, the study's high error rates for darker females should be interpreted as conservative, "optimistic" estimates of algorithmic failure in real-world conditions.
 
-Q2: _The study found that women of color showed the largest accuracy disparity across all three commercial systems tested. What combination of representation bias (in training data) and measurement bias (in the Fitzpatrick scale) could account for this specific intersectional pattern_
+Q2: _The study found that women of color showed the largest accuracy disparity across all three commercial systems tested. What combination of representation bias (in training data) and measurement bias (in the Fitzpatrick scale) could account for this specific intersectional pattern?_
 
-<u>Answer:</u>
+<u>Answer:</u> The accuracy disparity for women of color results from representation bias leaving them severely underrepresented in datasets dominated by lighter-skinned males and measurement bias in the Fitzpatrick scale, which provides only coarse categorizations for darker skin that fail to capture the skin color and gender variation necessary for accurate algorithmic learning.
 
-Q3: _The paper was published in 2018. IBM, Microsoft, and Face++ were notified of the findings. What remediation steps did these companies take? Were those steps sufficient to address the root causes identified in the paper? (Note: subsequent audits by researchers including the ACLU in 2018 and 2019 found continued disparities.) _
+Q3: _The paper was published in 2018. IBM, Microsoft, and Face++ were notified of the findings. What remediation steps did these companies take? Were those steps sufficient to address the root causes identified in the paper? (Note: subsequent audits by researchers including the ACLU in 2018 and 2019 found continued disparities.)_
 
-<u>Answer:</u>
+<u>Answer:</u> These companies released updated algorithms and more diverse datasets, but these measures were insufficient as later audits confirmed that intersectional accuracy disparities remained, which aligns with the 2025 AI Index's finding of a persistent "mitigation gap" where only 26% of organizations are actively addressing risks related to equity and fairness.
 
 Q4: _If a university deployed a facial recognition system for building access management, what populations would be most at risk based on the Gender Shades findings? What governance steps would be required before such a deployment?_
 
-<u>Answer:</u>
-
+<u>Answer:</u> Based on these findings, darker-skinned females and individuals aged 18–30 would be most at risk of building access errors, necessitating governance measures such as rigorous intersectional accuracy testing, transparent reporting of subgroup performance metrics, and the creation of clear institutional mechanisms for informed consent and redress. It would be a process both computationally and socially. 
 
 **Key terms:**
 | Term | My Definition|
 | :-- | :-- |
-| **Intersectional Bias** | |
-| **Fitzpatrick Skin Type Scale** | |
-| **Representation Bias** | |
-| **Benchmark Dataset Bias** | |
-| **Accuracy Disparity** | |
+| **Intersectional Bias** |Compounded errors occurring when multiple traits overlap, such as classification failures for darker females that neither gender nor skin type alone can explain.|
+| **Fitzpatrick Skin Type Scale** |A six-point dermatology system (Type I–VI) used as an objective phenotypic label to measure diversity more precisely than unstable racial categories. |
+| **Representation Bias** |Occurs when groups like women and people of color are underrepresented in training data, causing systems to perform poorly for those specific populations.|
+| **Benchmark Dataset Bias** | Inaccuracies arising when evaluation datasets have significant demographic skews, often because they were compiled using earlier automated tools with systematic errors.|
+| **Accuracy Disparity** |The measurable performance gap between subgroups, exemplified by error rates near 0% for lighter males versus nearly 35% for darker females. |
 
 ***
 ## Notes from Reading 2
