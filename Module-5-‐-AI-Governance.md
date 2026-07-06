@@ -79,7 +79,18 @@ Q4: _UNESCO calls for 'meaningful human oversight' of AI systems as a core princ
 |Purdue University| | | | | | |
 |Michigan State University| | | | | | |
 
-**Summary:**
+**Rationale:**
+<u>University of Arizona:</u> Broad teaching guidance and institutional AI resources cover faculty, staff, and students, but enforcement mechanisms remain distributed across existing university policies rather than a dedicated AI office. Faculty retain substantial discretion over classroom AI use.
+
+<u>Arizona State University:</u> Perhaps the clearest instructional guidance, with detailed syllabus language and explicit examples of permitted and prohibited classroom AI use. However, AI governance is still largely instructor-centered rather than enforced through a comprehensive university AI policy, and review timelines are not explicit.
+
+<u>Purdue University:</u> Purdue has one of the more mature governance approaches, emphasizing institutional data governance, approved enterprise tools, privacy, and security while providing clearer administrative oversight than many peers. Student protections and institutional responsibility are comparatively strong, although formal review cadence could still be more explicit.
+
+<u>Michigan State University:</u> MSU emphasizes responsible AI use, privacy, and academic freedom, providing substantial guidance while leaving pedagogical decisions largely to instructors. Like many universities, AI-specific enforcement and scheduled policy revision are less well developed than guidance documents.
+
+**Summary:** Among these institutions, Purdue University has the strongest overall AI governance because it combines institutional oversight with clear attention to data governance, privacy, approved technologies, and accountability. Arizona State University offers the clearest classroom guidance, while the University of Arizona and Michigan State University emphasize responsible AI use and preserve faculty autonomy in instructional decisions.
+
+The most common weakness across all four institutions is the lack of a defined policy review schedule. Because AI evolves rapidly, policies should be reviewed at least annually. Another shared gap is limited AI-specific enforcement; responsibilities are generally distributed across existing privacy, IT, and academic integrity offices rather than supported by dedicated reporting and enforcement procedures. Overall, these institutions prioritize flexibility and academic freedom but have opportunities to strengthen governance through more explicit oversight and regular policy updates.
 
 ***
 ## Task 2: Regulatory Framework Principle Application
@@ -94,7 +105,7 @@ Q4: _UNESCO calls for 'meaningful human oversight' of AI systems as a core princ
 |UNESCO| | | | |
 |UNESCO| | | | |
 
-**Summary:**
+**Summary:**  
 
 
 ***
