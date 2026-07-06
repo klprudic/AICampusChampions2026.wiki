@@ -8,32 +8,30 @@
 
 Q1: _What are the three structural elements of a community of practice? Using these three elements, describe whether the AI Campus Champions workshop cohort currently meets the definition of a CoP — or falls short on one or more elements._
 
-<u>Answer:</u>
-
+<u>Answer:</u> A community of practice is structured around a shared domain of interest, a community of relationships, and a shared practice of knowledge. The AI Campus Champions cohort currently meets the domain and community requirements through their shared interest in AI and workshop interactions, but they may fall short on practice if they have not yet developed sustained, shared methods or tools for addressing real-world institutional problems.
 
 Q2: _This article distinguishes between 'core members' (active contributors), 'active members' (regular participants), and 'peripheral members' (observers). How should an AI Campus Champion initiative accommodate all three participation levels without requiring everyone to become a core member?_
 
-<u>Answer:</u>
-
+<u>Answer:</u> The initiative should build benches for peripheral members by providing low-stakes opportunities to observe interactions and gain insights without the pressure to actively contribute or lead. It must also orchestrate private community spaces, such as one-on-one networking or semiprivate discussion forums, that allow members to engage at their own pace while building a fire of exciting events to draw them toward the center over time.
 
 Q3: _The book argues that CoPs cannot be mandated — they must be cultivated. What are the implications for how an AI Campus Champion at a university should propose an AI literacy initiative to leadership? What language would create space for cultivation rather than imposing a mandate?_
 
-<u>Answer:</u>
+<u>Answer:</u> Proposing the initiative as a cultivated community means framing it as a way to shepherd the evolution of existing personal networks rather than creating a rigid, top-down organizational structure. Language should shift from implementing a fixed curriculum to inviting aliveness and catalyzing a dialogue between inside and outside perspectives to help the community's own internal energy and value emerge.
 
 
-Q4: _This article identifies 'knowledge stewarding' as a key CoP function — the active curation and sharing of the community's knowledge. What knowledge management structures (shared resources, meeting rhythms, documentation practices) would an AI Campus Champion network need to function as a genuine CoP? _
+Q4: _This article identifies 'knowledge stewarding' as a key CoP function — the active curation and sharing of the community's knowledge. What knowledge management structures (shared resources, meeting rhythms, documentation practices) would an AI Campus Champion network need to function as a genuine CoP?_
 
-<u>Answer:</u>
+<u>Answer:</u> A genuine CoP requires a consistent rhythm of public events such as regular problem-solving meetings or workshops balanced with back-channel one-on-one exchanges that strengthen individual relationships. It also needs knowledge-sharing structures like a shared website or "projects to define key practices" that allow the group to systematically capture and access the collective logic behind their technical solutions.
 
 **Key terms:**
 | Term | My Definition|
 | :-- | :-- |
-| **Community of Practice (CoP)** | |
-| **Domain (CoP)** | |
-| **Community (CoP)** | |
-| **Practice (CoP)** | |
-| **Knowledge stewardship** | |
-| **Legitimate Peripheral Participation** | |
+| **Community of Practice (CoP)** |A voluntary and organic social group that evolves to facilitate collective learning through the interaction of people who share a common interest or set of problems.|
+| **Domain (CoP)** |The specific field of interest and complex issues that defines a community’s purpose and creates the common ground necessary for members to share knowledge.|
+| **Community (CoP)** |The social fabric of enduring relationships and interactions that provides a "neutral place" for members to build trust and exchange candid advice.|
+| **Practice (CoP)** |The specific set of frameworks, tools, and underlying logic that a community develops and maintains to solve recurring problems in their field.|
+| **Knowledge stewardship** |The active curation and sharing of a community's collective experience to help its members leverage their expertise and discover new organizational value.|
+| **Legitimate Peripheral Participation** |A learning model where newcomers gain competence and insights by observing and performing low-risk tasks on the sidelines of a community's active work.|
 
 ***
 ## Notes from Reading 2
