@@ -41,32 +41,32 @@ Q4: _This article identifies 'knowledge stewarding' as a key CoP function — th
 
 Q1: _Map the six workshop modules to the six levels of Bloom's Revised Taxonomy. For each module, identify the primary cognitive process level targeted and one learning objective verb from that module that matches the taxonomy's recommended verbs._
 
-<u>Answer:</u>
+<u>Answer:</u>  Modules 1 and 5 target Understand, while Module 4 focuses on Remember.  Modules 2, 3, and 6 target higher-order levels such as Evaluate (verb: critiquing emergent reasoning), Analyze (verb: differentiating harm mechanisms), and Create (verb: generating a proposal).
 
 
 Q2: _The original Bloom's taxonomy (Bloom, 1956) used nouns (Knowledge, Comprehension, Application...); this paper revised it to use verbs (Remember, Understand, Apply...). Why does the verb formulation produce more measurable learning objectives?_
 
-<u>Answer:</u>
+<u>Answer:</u> The verb formulation is more measurable because it focuses on the Cognitive Process dimension, which explicitly describes what the learner is expected to do with the subject matter content. This allows educators to move away from vague nouns toward specific, observable actions like executing, critiquing, or producing that can be directly assessed.
 
 
 Q3: _This paper adds a fourth knowledge type — Metacognitive Knowledge — to the three in Bloom's original (Factual, Conceptual, Procedural). What is metacognitive knowledge? Give one example of a learning outcome in your professional domain that targets metacognitive knowledge._
 
-<u>Answer:</u>
+<u>Answer:</u> Metacognitive knowledge involves knowledge about cognition in general as well as a person's awareness and knowledge of one’s own cognition. In the field of AI literacy, a relevant outcome would be developing strategic knowledge to determine when to verify an AI's output while remaining aware of your own human tendency to impute meaning into fluent but mindless text.
 
 
 Q4: _When designing an AI literacy learning experience for your colleagues, at which Bloom's level would you start — and why? What evidence from this workshop's design would you cite to justify your choice?_
 
-<u>Answer:</u>
+<u>Answer:</u> I would start at the Understand and Remember levels because the taxonomy is a hierarchy where mastery of each simpler category is typically a prerequisite to mastery of the next more complex one. This workshop's design supports this by first requiring us to summarize core risks and define technical terms like _stochastic parrots_ before asking us to critique academic papers or propose institutional initiatives and adventures.
 
 **Key terms:**
 | Term | My Definition|
 | :-- | :-- |
-| **Cognitive Process Dimension** | |
-| **Knowledge Dimension** | |
-| **Learning Objective Verb** | |
-| **Metacognitive Knowledge** | |
-| **Bloom's Revised Taxonomy** | |
-| **Measurable Learning Objective** | |
+| **Cognitive Process Dimension** | This is the horizontal axis of the Taxonomy Table that uses verbs to classify the six major categories of thinking (Remember, Understand, Apply, Analyze, Evaluate, and Create) based on their judged complexity.|
+| **Knowledge Dimension** |This is the vertical axis of the Taxonomy Table in the reading that uses nouns to categorize the four types of subject matter content a student is expected to learn: Factual, Conceptual, Procedural, and Metacognitive knowledge.|
+| **Learning Objective Verb** |The intended cognitive action, such as "interpreting" or "generating," which explicitly describes what the student is expected to do with the subject matter content.|
+| **Metacognitive Knowledge** |A category of knowledge which involves a student's awareness and knowledge of their own cognition as well as general strategic knowledge about how to approach and adapt to various cognitive tasks.|
+| **Bloom's Revised Taxonomy** |A two-dimensional framework that evolved from the original 1956 version to provide educators with a common language for classifying objectives, activities, and assessments by intersecting types of knowledge with cognitive processes.|
+| **Measurable Learning Objective** |A learning objective is measurable when it is clearly framed with a noun (subject matter) and a verb (cognitive process), allowing for an observable demonstration of learning that can be evaluated through specific assessments.|
 
 ***
 ## Task 1: AI Adoption Initiative Design Canvas
