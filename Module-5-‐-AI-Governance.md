@@ -122,26 +122,26 @@ Q4: _UNESCO calls for 'meaningful human oversight' of AI systems as a core princ
 
 **General Education Course GenAI Acceptable Use Guidelines**
 
-<u>Course Name:</u>
+<u>Course Name:</u> WFSC 140 - *Wildlife at the Movies*
 
-<u>Effective Game:</u>
+<u>Effective Date:</u> 2026-08-21
 
-<u>Purpose:</u>
+<u>Purpose:</u> to establish clear boundaries for academic integrity while empowering them to ethically leverage AI as a tool for critical thinking, personalized learning, and innovative research.
 
-<u>Scope:</u>
+<u>Scope:</u> includes enrolled students, academic advisors, graders, teaching assistants, and instructors to clarify the role of GenAI in this course and how learning is done and evaluated by others. 
 
 <u>Key Definitions:</u>
-* AI-generated content:
-* AI-assisted content:
-* Approved AI tool:
+* AI-generated content: refers to any text, image, audio, video, or code that is autonomously created by Generative Artificial Intelligence (GenAI) models rather than by a human.   
+* AI-assisted content: refers to text, images, audio, or code created through a human-machine collaboration. Instead of the AI creating the piece autonomously, a human guides the AI to brainstorm, outline, draft, or polish the material, maintaining editorial control and creative direction throughout the process.
+* Approved AI tool: All GenAI chatbots (i.e ChatGPT, Gemini, Claude)
 
-<u>Permitted Uses:</u>
+<u>Permitted Uses:</u> GenAI may be used on all film reviews per the instructions, examples, and rubric. Other usage is not permitted.
 
-<u>Restricted Uses:</u>
+<u>Restricted Uses:</u> GenAI may not be used for the discussions or signature assignments. Please see instructions, examples, and rubric for how usage is evaluated.  
 
-<u>Disclosure Requirements:</u>
+<u>Disclosure Requirements:</u> GenAI platform and usage must be referenced per course policy on Brightspace. 
 
-<u>Last Updated:</u> 2026-07-06 by instructor of course
+<u>Last Updated:</u> 2026-07-06 by course instructor
 
 
 
