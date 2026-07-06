@@ -71,11 +71,37 @@ Q4: _UNESCO calls for 'meaningful human oversight' of AI systems as a core princ
 ***
 ## Task 1: Comparative Policy Analysis
 
+**Peer Institution Comparison**
+| Institution | Scope | Clarity | Enforcement | Student Protections | Faculty and Staff Rights | Update Policy |
+| :-- | :-- | :-- | :-- | :-- | :-- | :-- |
+|University of Arizona| | | | | | |
+|Arizona State University| | | | | | |
+|Purdue University| | | | | | |
+|Michigan State University| | | | | | |
+
+**Summary:**
+
 ***
 ## Task 2: Regulatory Framework Principle Application
 
 ***
 ## Task 3: AI Policy Position
+
+**Position Paper Outline**
+Position:
+
+Opening Statement:
+
+Evidence Block 1:
+
+Evidence Block 2:
+
+Counter Argument Statement:
+
+Rebuttal Statement:
+
+Closing Sentence:
+
 
 ***
 ## Task 4: Unit-Level AI Acceptable Use Guidelines
