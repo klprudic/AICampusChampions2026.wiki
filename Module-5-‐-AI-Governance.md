@@ -8,31 +8,31 @@
 
 Q1: _The NIST AI RMF organizes risk management into four functions: GOVERN, MAP, MEASURE, MANAGE. What does each function cover, and what happens in an organization that has only implemented GOVERN (written policies) without MAP or MEASURE?_
 
-<u>Answer:</u>
+<u>Answer:</u> GOVERN establishes the organizational culture and policies, while MAP identifies context-specific risks, MEASURE analyzes their magnitude, and MANAGE prioritizes treatment. An organization that only implements GOVERN possesses a policy shell but lacks the contextual awareness and empirical data required to actually identify, assess, or mitigate specific AI failures.
 
 
 Q2: _NIST lists eight trustworthiness properties for AI systems. Which three are most relevant to AI used in student-facing services at a university, and why?_
 
-<u>Answer:</u>
+<u>Answer:</u>Privacy-enhanced, fair, and accountable/transparent properties are vital for student services to protect sensitive personal data and ensure equitable academic outcomes for all demographics. These properties ensure that automated decisions are non-discriminatory and that students understand how their data is used and how to seek redress for incorrect outputs.
 
 
 Q3: _The NIST framework is 'voluntary' in the U.S. context — there is no current federal law requiring its adoption. What incentive structures (accreditation, grant requirements, litigation risk) might effectively make it de facto mandatory for research universities?_
 
-<u>Answer:</u>
+<u>Answer:</u>Federal agencies may require NIST alignment as a condition for research grants to ensure that projects meet professional responsibility and ethical data standards. Additionally, following the framework can mitigate litigation risk by providing a documented, consensus-driven defense that the university took proactive steps to manage foreseeable harms.
 
 
 Q4: _How does the NIST AI RMF's definition of 'AI risk' compare to the way your institution currently discusses AI risk in its communications or policies? What risk categories does your institution address? What does it miss?_
 
-<u>Answer:</u>
+<u>Answer:</u>NIST defines AI risk as a composite of probability and socio-technical impact on individuals and society, whereas my institution's policies primarily focus on narrow categories like academic integrity and data security. While our current communications address privacy and deployment risks, we often miss the broader environmental impacts and systemic human-cognitive biases that the NIST framework explicitly catalogs.
 
 **Key terms:**
 | Term | My Definition|
 | :-- | :-- |
-| **Risk Management Framework Core Functions** | |
-| **AI Trustworthiness Properties** | |
-| **AI Actor** | |
-| **Risk Management** | |
-| **Principles-Based Governance** | |
+| **Risk Management Framework Core Functions** |The Core consists of four high-level functions—GOVERN, MAP, MEASURE, and MANAGE—that organize specific actions and outcomes to manage AI risks throughout the system lifecycle|
+| **AI Trustworthiness Properties** |These are the key characteristics of trustworthy AI systems, which include being valid and reliable, safe, secure and resilient, accountable and transparent, explainable and interpretable, privacy-enhanced, and fair with harmful bias managed.|
+| **AI Actor** |Any individual or organization playing an active role in the AI system lifecycle, including those who design, develop, deploy, operate, or evaluate AI systems.|
+| **Risk Management** |Refers to coordinated activities used to direct and control an organization with regard to risk, specifically by minimizing potential negative impacts while identifying opportunities to maximize positive ones.|
+| **Principles-Based Governance** |Primarily addressed in the GOVERN function, this involves establishing a structure that aligns AI risk management with an organization's core values, principles, and strategic priorities.|
 
 ***
 ## Notes from Reading 2
@@ -42,31 +42,31 @@ Q4: _How does the NIST AI RMF's definition of 'AI risk' compare to the way your 
 
 Q1: _The UNESCO Recommendation is legally non-binding but was adopted unanimously by 193 member states. What does this status imply for its authority relative to the EU AI Act (legally binding) and the NIST AI RMF (voluntary U.S. framework)?_
 
-<u>Answer:</u>
+<u>Answer:</u>The UNESCO Recommendation serves as a "standard-setting instrument" representing a global consensus that provides a universal normative framework to guide states in formulating their own national legislation. While voluntary like the NIST AI RMF, its unanimous global adoption gives it a unique diplomatic authority that encourages member states to translate its principles into legally binding measures similar to the EU AI Act.
 
 
 Q2: _UNESCO grounds its framework in human rights law rather than technical risk management. How does this rights-based framing change the governance questions a university would need to ask before deploying an AI system in student advising?_
 
-<u>Answer:</u>
+<u>Answer:</u>A rights-based framing shifts the university’s focus from purely technical metrics to asking if the system protects "human dignity, autonomy, and human agency" during its interactions with students. Governance questions must prioritize ensuring that students are never "objectified" by the tool and that an "effective remedy" exists for them to challenge and correct automated advising decisions.
 
 
 Q3: _Compare UNESCO's list of core values with NIST's trustworthiness properties. What does UNESCO address that NIST does not? What does NIST address that UNESCO treats only implicitly?_
 
-<u>Answer:</u>
+<u>Answer:</u>UNESCO explicitly establishes "environment and ecosystem flourishing" and the value of living in "peaceful, just and interconnected societies" as core motivating ideals for AI development. Conversely, NIST highlights technical "validity and reliability" as distinct trustworthiness properties, whereas UNESCO treats these primarily as implicit requirements within its principles of proportionality and safety and security.
 
 
 Q4: _UNESCO calls for 'meaningful human oversight' of AI systems as a core principle. What does 'meaningful' oversight require in a university context — what mechanisms would make oversight more than a formality?_
 
-<u>Answer:</u>
+<u>Answer:</u>Meaningful oversight requires that ultimate ethical and legal responsibility for any AI outcome must always be attributable to a natural or legal person rather than the system. To move beyond a formality, universities must provide students the option to have AI-generated decisions reviewed and corrected by a designated staff member.
 
 **Key terms:**
 | Term | My Definition|
 | :-- | :-- |
-| **Multi-Stakeholder Governance** | |
-| **Human Rights-Based AI Governance** | |
-| **UNESCO Right to Privacy** | |
-| **Meaningful Human Oversight** | |
-| **Equity in AI Benefit Distribution** | |
+| **Multi-Stakeholder Governance** |An approach that enables diverse groups, including governments, the private sector, and civil society, to share responsibility and engage in global dialogue throughout the AI life cycle to ensure an inclusive governance model where benefits are shared by all.|
+| **Human Rights-Based AI Governance** |This framework anchors the development and implementation of AI norms in international human rights law to guide technologies in a direction that respects human dignity, agency, and fundamental freedoms.|
+| **UNESCO Right to Privacy** |Essential for human dignity and autonomy, this right must be promoted through international legal frameworks and multi-stakeholder data protection mechanisms that allow individuals to retain control over their personal information throughout the AI life cycle.|
+| **Meaningful Human Oversight** |This principle requires that ethical and legal responsibility for any stage of the AI life cycle is always attributable to physical or legal persons, ensuring that humans retain ultimate authority and the ability to review or correct automated decisions.|
+| **Equity in AI Benefit Distribution** |This involves a global commitment to solidarity ensuring that all populations, especially those in low- and middle-income countries, have fair access to AI developments and are protected from being left behind by technological progress.|
 
 ***
 ## Task 1: Comparative Policy Analysis
