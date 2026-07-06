@@ -102,7 +102,7 @@ Q4: _UNESCO calls for 'meaningful human oversight' of AI systems as a core princ
 
 **Position Paper Outline**
 
-<u>Position:</u>
+<u>Position:</u> *Should universities restrict which AI vendors faculty may use with student data, even at the cost of limiting pedagogical innovation?*
 
 <u>Opening Statement:</u>
 
