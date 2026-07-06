@@ -98,7 +98,7 @@ The most common weakness across all four institutions is the lack of a defined p
 **Regulatory Framework Comparison**
 | Document | Principle | Quote | Institutional Scenario | Operational Implication |
 | :-- | :-- | :-- | :-- | :-- |
-|NIST| | | | |
+|NIST|Governance|Senior leadership sets the tone for risk management within an organization and with it organizational|Provost adopts campus AI policies|rovost leads the institutional AI strategy |
 |NIST| | | | |
 |NIST| | | | |
 |UNESCO| | | | |
