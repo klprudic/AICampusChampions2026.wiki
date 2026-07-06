@@ -74,10 +74,10 @@ Q4: _UNESCO calls for 'meaningful human oversight' of AI systems as a core princ
 **Peer Institution Comparison**
 | Institution | Scope | Clarity | Enforcement | Student Protections | Faculty and Staff Rights | Update Policy |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-|University of Arizona| | | | | | |
-|Arizona State University| | | | | | |
-|Purdue University| | | | | | |
-|Michigan State University| | | | | | |
+|University of Arizona|4 |4 |3 |4 |5 |2 |
+|Arizona State University|4 |5 |3 |3 |3 |2 |
+|Purdue University|5 |4 |4 |4 |5 |2 |
+|Michigan State University|4 |4 |3 |3 |5 |2 |
 
 **Rationale:**
 <u>University of Arizona:</u> Broad teaching guidance and institutional AI resources cover faculty, staff, and students, but enforcement mechanisms remain distributed across existing university policies rather than a dedicated AI office. Faculty retain substantial discretion over classroom AI use.
