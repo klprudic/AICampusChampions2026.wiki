@@ -104,18 +104,17 @@ Q4: _UNESCO calls for 'meaningful human oversight' of AI systems as a core princ
 
 <u>Position:</u> *Should universities restrict which AI vendors faculty may use with student data, even at the cost of limiting pedagogical innovation?*
 
-<u>Opening Statement:</u>
+<u>Opening Statement:</u> Universities should restrict faculty to institutionally approved AI vendors when student data are involved because protecting privacy, ensuring legal compliance, and maintaining institutional trust outweigh the costs of reduced pedagogical flexibility.
 
-<u>Evidence Block 1:</u>
+<u>Evidence Block 1:</u> Student records are protected by laws and institutional policies that require careful handling of personally identifiable information. Approved AI vendors typically undergo security, privacy, and compliance reviews that evaluate data storage, retention, encryption, and contractual safeguards. Restricting AI use to vetted platforms reduces the risk of unauthorized data exposure, legal liability, and inconsistent privacy practices across courses.
 
-<u>Evidence Block 2:</u>
+<u>Evidence Block 2:</u> A standardized set of approved AI tools allows universities to provide faculty training, technical support, and clear guidance for ethical classroom use. Consistent platforms also make it easier to monitor accessibility, bias mitigation, and transparency while ensuring equitable student experiences. Faculty can still innovate by designing creative assignments and instructional strategies within secure, institutionally supported AI environments.
 
-<u>Counter Argument Statement:</u>
+<u>Counter Argument Statement:</u> Limiting faculty to approved AI vendors may slow innovation by preventing instructors from experimenting with emerging tools that could improve learning and engagement.
 
-<u>Rebuttal Statement:</u>
+<u>Rebuttal Statement:</u> Universities can balance innovation with responsibility by maintaining a streamlined process for evaluating and approving new AI vendors while requiring that student data be used only with platforms that meet institutional privacy and security standards.
 
-<u>Closing Sentence:</u>
-
+<u>Closing Sentence:</u> Restricting AI vendors that handle student data is a prudent policy because it protects students, reduces institutional risk, and still permits meaningful pedagogical innovation through carefully governed adoption of new technologies.
 
 ***
 ## Task 4: Unit-Level AI Acceptable Use Guidelines
