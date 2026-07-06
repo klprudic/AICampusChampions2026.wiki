@@ -84,23 +84,33 @@ Q4: _UNESCO calls for 'meaningful human oversight' of AI systems as a core princ
 ***
 ## Task 2: Regulatory Framework Principle Application
 
+**Regulatory Framework Comparison**
+| Document | Principle | Quote | Institutional Scenario | Operational Implication |
+| :-- | :-- | :-- | :-- | :-- |
+|NIST| | | | |
+|NIST| | | | |
+|NIST| | | | |
+|UNESCO| | | | |
+|UNESCO| | | | |
+|UNESCO| | | | |
 ***
 ## Task 3: AI Policy Position
 
 **Position Paper Outline**
-Position:
 
-Opening Statement:
+<u>Position:</u>
 
-Evidence Block 1:
+<u>Opening Statement:</u>
 
-Evidence Block 2:
+<u>Evidence Block 1:</u>
 
-Counter Argument Statement:
+<u>Evidence Block 2:</u>
 
-Rebuttal Statement:
+<u>Counter Argument Statement:</u>
 
-Closing Sentence:
+<u>Rebuttal Statement:</u>
+
+<u>Closing Sentence:</u>
 
 
 ***
