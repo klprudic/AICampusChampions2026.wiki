@@ -28,7 +28,7 @@ Q4: _How does the NIST AI RMF's definition of 'AI risk' compare to the way your 
 **Key terms:**
 | Term | My Definition|
 | :-- | :-- |
-| **Risk Management Framework Core Functions** |The Core consists of four high-level functions—GOVERN, MAP, MEASURE, and MANAGE—that organize specific actions and outcomes to manage AI risks throughout the system lifecycle|
+| **Risk Management Framework Core Functions** |The Core consists of four high-level functions (GOVERN, MAP, MEASURE, and MANAGE) that organize specific actions and outcomes to manage AI risks throughout the system lifecycle|
 | **AI Trustworthiness Properties** |These are the key characteristics of trustworthy AI systems, which include being valid and reliable, safe, secure and resilient, accountable and transparent, explainable and interpretable, privacy-enhanced, and fair with harmful bias managed.|
 | **AI Actor** |Any individual or organization playing an active role in the AI system lifecycle, including those who design, develop, deploy, operate, or evaluate AI systems.|
 | **Risk Management** |Refers to coordinated activities used to direct and control an organization with regard to risk, specifically by minimizing potential negative impacts while identifying opportunities to maximize positive ones.|
@@ -98,15 +98,14 @@ The most common weakness across all four institutions is the lack of a defined p
 **Regulatory Framework Comparison**
 | Document | Principle | Quote | Institutional Scenario | Operational Implication |
 | :-- | :-- | :-- | :-- | :-- |
-|NIST|Governance|Senior leadership sets the tone for risk management within an organization and with it organizational|Provost adopts campus AI policies|rovost leads the institutional AI strategy |
-|NIST| | | | |
-|NIST| | | | |
-|UNESCO| | | | |
-|UNESCO| | | | |
-|UNESCO| | | | |
+|NIST|Governance|Senior leadership sets the tone for risk management within an organization and with it organizational|Provost adopts campus AI policies|Provost leads the institutional AI strategy|
+|NIST|Contextual Mapping|Early decisions in identifying purposes and objectives of an AI system can alter its behavior|Purchasing a new admissions algorithm|Document specific recruitment goals before model procurement|
+|NIST|Meaningful Transparency|Meaningful transparency provides access to appropriate levels of information based on the stage of development|Automated grading in large classes|Disclose model parameters to students upon request|
+|UNESCO|Human Oversight|...human care and final decision of diagnosis and treatment are taken always by humans while|Student mental health AI screening |Clinicians must review all automated health assessments |
+|UNESCO|Data Protection|data for AI systems be collected used shared archived and deleted in ways that are transparent and reliable|Research data involving human subjects|Implement secure data deletion protocols for research|
+|UNESCO|Inclusion|..tackle digital divides and ensure inclusive access to and participation in the development of AI|AI literacy workshops for staff|Provide equitable access to advanced AI tools|
 
-**Summary:**  
-
+**Summary:** UNESCO establishes global ethical guardrails prioritizing human rights, whereas NIST operationalizes these values through its technical risk functions. Crucially, both address the most common gap: a lack of contextual awareness, ensuring high-level policies (Govern) are grounded in empirical data and specific situational risks (Map/Measure).  
 
 ***
 ## Task 3: AI Policy Position
