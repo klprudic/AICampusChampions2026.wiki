@@ -93,6 +93,10 @@ Q4: _UNESCO calls for 'meaningful human oversight' of AI systems as a core princ
 |UNESCO| | | | |
 |UNESCO| | | | |
 |UNESCO| | | | |
+
+**Summary:**
+
+
 ***
 ## Task 3: AI Policy Position
 
@@ -115,6 +119,32 @@ Q4: _UNESCO calls for 'meaningful human oversight' of AI systems as a core princ
 
 ***
 ## Task 4: Unit-Level AI Acceptable Use Guidelines
+
+**General Education Course GenAI Acceptable Use Guidelines**
+
+<u>Course Name:</u>
+
+<u>Effective Game:</u>
+
+<u>Purpose:</u>
+
+<u>Scope:</u>
+
+<u>Key Definitions:</u>
+* AI-generated content:
+* AI-assisted content:
+* Approved AI tool:
+
+<u>Permitted Uses:</u>
+
+<u>Restricted Uses:</u>
+
+<u>Disclosure Requirements:</u>
+
+<u>Last Updated:</u> 2026-07-06 by instructor of course
+
+
+
 
 
 *** 
