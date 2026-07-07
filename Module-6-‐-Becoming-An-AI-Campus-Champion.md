@@ -115,7 +115,8 @@ Q4: _When designing an AI literacy learning experience for your colleagues, at w
 | :-- | :-- | :-- | :-- | :-- | :-- |
 
 **Concept Map Revision**
-Insert Old Concept Map
+
+![image](https://github.com/klprudic/AICampusChampions2026/blob/main/Images/ConceptMapDraft.png)
 
 Insert Revised Concept Map
 
