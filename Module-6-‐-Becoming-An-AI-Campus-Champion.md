@@ -112,18 +112,18 @@ Q4: _When designing an AI literacy learning experience for your colleagues, at w
 
 | Days | Action | Collaborator | Resources Needed | Challenge | Anticipated Workaround |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| **Day 5** | **Draft 5 Modules:** Core text for GenAI film critique. | Instructor | Film list | Weak prompt logic. | Insert strict AI output check step. |
-| **Day 12** | **Design Prompts:** Create step-by-step assignments. | WAC | AI tool list | Generic AI text. | Mandate persona-based styling. |
-| **Day 19** | **Templates:** Build student reflection forms. | UCATT | Policy guide | Student pushback. | Keep forms short and direct. |
-| **Day 26** | **Rubrics:** Build 300+ student grading scales. | TAs/Graders | LMS tools | TA bottlenecks. | Use pre-set comment banks. |
-| **Day 33** | **Instructor Guide:** Finalize cross-field guides. | Advisors | AI terms | Adaptability gaps. | Add a translation matrix. |
-| **Day 40** | **LMS Setup:** Build course tracks on Brightspace. | UCATT Tech | Rubric files | Disclosure errors. | Record a 2-min tutorial video. |
-| **Day 47** | **Artifacts:** Generate sample student workflows. | Instructor | LLM access | Plagiarism risk. | Use off-syllabus films as models. |
-| **Day 54** | **Review:** Mid-cohort audit for equity/safeguards. | Peer Cohort | Draft kit | Tech skill gaps. | Standardize AI tool vocabulary. |
-| **Day 65** | **Pilot Launch:** Deploy toolkit in WFSC 140. | Students/TAs | Live LMS | Initial tech bugs. | Launch active tech help board. |
-| **Day 72** | **Feedback:** Review early student work/clarity. | Graduate TAs | Brief surveys | Low response rate. | Embed surveys in reflections. |
-| **Day 79** | **Package Kit:** Bundle files into clean folder structure. | UA Libraries | Final files | Messy file layout. | Order folders by workflow steps. |
-| **Day 86** | **Share:** Disseminate to UA and outline journal article. | Campus Net | Journal guides | Formatting limits. | Focus paper on open-access link. |
+| 5 | **Draft 5 Modules:** Core text for GenAI film critique. | Instructor | Film list | Weak prompt logic. | Insert strict AI output check step. |
+| 12 | **Design Prompts:** Create step-by-step assignments. | WAC | AI tool list | Generic AI text. | Mandate persona-based styling. |
+| 19 | **Templates:** Build student reflection forms. | UCATT | Policy guide | Student pushback. | Keep forms short and direct. |
+| 26 | **Rubrics:** Build 300+ student grading scales. | TAs/Graders | LMS tools | TA bottlenecks. | Use pre-set comment banks. |
+| 33 | **Instructor Guide:** Finalize cross-field guides. | Advisors | AI terms | Adaptability gaps. | Add a translation matrix. |
+| 40 | **LMS Setup:** Build course tracks on Brightspace. | UCATT Tech | Rubric files | Disclosure errors. | Record a 2-min tutorial video. |
+| 47 | **Artifacts:** Generate sample student workflows. | Instructor | LLM access | Plagiarism risk. | Use off-syllabus films as models. |
+| 54 | **Review:** Mid-cohort audit for equity/safeguards. | Peer Cohort | Draft kit | Tech skill gaps. | Standardize AI tool vocabulary. |
+| 65 | **Pilot Launch:** Deploy toolkit in WFSC 140. | Students/TAs | Live LMS | Initial tech bugs. | Launch active tech help board. |
+|73 | **Feedback:** Review early student work/clarity. | Graduate TAs | Brief surveys | Low response rate. | Embed surveys in reflections. |
+| 79 | **Package Kit:** Bundle files into clean folder structure. | UA Libraries | Final files | Messy file layout. | Order folders by workflow steps. |
+| 86 | **Share:** Disseminate to UA and outline journal article. | Campus Net | Journal guides | Formatting limits. | Focus paper on open-access link. |
 
 **Concept Map Revision**
 
