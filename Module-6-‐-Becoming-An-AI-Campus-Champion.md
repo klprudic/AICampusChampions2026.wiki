@@ -71,14 +71,55 @@ Q4: _When designing an AI literacy learning experience for your colleagues, at w
 ***
 ## Task 1: AI Adoption Initiative Design Canvas
 
+Image insert
+
+<u>Problem Statement:</u>
+<u>Target Audience:</u>
+<u>AI Tools and Approach:</u>
+<u>Ethical Safeguards:</u>
+<u>Equity Considerations:</u> 
+<u>Success Metrics:</u>
+<u>Rollout Plan:</u> (Step 1). (Step 2). (Step 3). 
+
+<u>Elevator Pitch:</u>
+
 ***
 ## Task 2: Stakeholder Communication
+
+<u>Format:</u> professional email
+<u>Recipient:</u>
+<u>The Problem:</u>
+<u>The Approach:</u>
+<u>Anticipated Objection:</u>
+<u>Response:</u>
+<u>Call To Action:</u>
+
+<u>Full Email:</u>
 
 ***
 ## Task 3: Peer Initiative Review
 
+**Canvas in Task 1**
+
+| Reviewer | Problem Clarity | Evidence Design Element | Equity | Feasibility | Open Question |
+| :-- | :-- | :-- | :-- | :-- | :-- |
+
+
 ***
 ## Task 4: Action Plan and Concept Map
+
+**Action Plan**
+
+| Days | Action | Collaborator | Resources Needed | Challenge | Anticipated Workaround |
+| :-- | :-- | :-- | :-- | :-- | :-- |
+
+**Concept Map Revision**
+Insert Old Concept Map
+
+Insert Revised Concept Map
+
+<u>Revision Notes:</u> There are 5 new nodes: (Node 1) . (Node 2) . (Node 3) . (Node 4) . (Node 5) . There are 3 new connections: (Connection 1) . (Connection 2) . (Connection 3) .
+
 
 
 *** 
