@@ -87,14 +87,38 @@ Q4: _When designing an AI literacy learning experience for your colleagues, at w
 ## Task 2: Stakeholder Communication
 
 <u>Format:</u> professional email
-<u>Recipient:</u>
-<u>The Problem:</u>
-<u>The Approach:</u>
-<u>Anticipated Objection:</u>
-<u>Response:</u>
-<u>Call To Action:</u>
+
+<u>Recipient:</u>GenEd professors in the Exploring Perspective-Artist category
+
+<u>The Problem:</u> Large-enrollment online General Education courses often struggle to provide meaningful opportunities for students to develop authentic artistic voice, practice revision, and receive feedback at scale while maintaining academic integrity in the era of GenAI.
+
+<u>The Approach:</u> WFSC 140 Wildlife at the Movies will integrate GenAI as a guided learning tool through a sequence of five writing and revision assignments where students analyze, critique, and refine AI-generated film reviews to strengthen their own interpretation, creativity, and authorship. The project will develop a scalable GenAI and Artistic Voice toolkit including assignments, rubrics, reflection activities, and instructor resources that can support implementation in large online and writing-intensive courses across disciplines.
+
+<u>Anticipated Objection:</u> Some may argue that using GenAI in writing assignments encourages students to rely on AI-generated content rather than developing independent creativity and critical thinking skills.
+
+<u>Response:</u> By positioning GenAI as an object of critique and a revision partner rather than a replacement for student thinking, these activities help students become more intentional writers who understand authorship, creative choices, and ethical technology use.
+
+<u>Call To Action:</u> Support the development and dissemination of GenAI-supported revision pedagogy that empowers students to use emerging technologies while strengthening their own analytical voices and creative perspectives.
 
 <u>Full Email:</u>
+
+Hi Folks,
+
+Happy summer! I am reaching out to share a project I am developing through the AI Campus Champions Cohort focused on integrating Generative AI (GenAI) into General Education Artist courses in ways that strengthen, rather than replace, student creativity, critical thinking, and authentic voice.
+
+In my large-enrollment online General Education Exploring Perspectives–Artist course, WFSC 140 Wildlife at the Movies, I have been using GenAI as part of a sequence of five writing and revision assignments centered on film criticism, creativity, and artistic interpretation. Students begin by using GenAI to generate a film review in the style of a specific critic, then critically evaluate and revise the output to better align with course concepts while incorporating their own perspectives and analytical voice. Through this process, students reflect on authorship, audience, revision, and the creative decisions involved in storytelling and criticism.
+
+This work addresses a challenge many of us face in large-enrollment courses: how do we create meaningful opportunities for students to practice creativity, develop an individual artistic voice, and engage deeply with revision while navigating the rapidly changing landscape of GenAI? Rather than treating AI as a shortcut, this approach positions GenAI as a learning tool that students can analyze, question, and refine as part of their creative process.
+
+Through the AI Campus Champions Cohort, I am developing a scalable instructional toolkit, GenAI and Artistic Voice: A Framework for Critical and Creative Revision in Large Online Courses. The toolkit will include adaptable assignment prompts, student reflection activities, grading rubrics, instructor guidance, example workflows, and strategies for ethical GenAI integration. Although the materials are being piloted in WFSC 140, the goal is to create resources that can be adapted across General Education Artist courses and other writing-intensive learning environments at the University of Arizona.
+
+I would value the opportunity to learn from your experiences teaching Artist courses and to explore how these ideas might translate across different creative disciplines. I am particularly interested in hearing your perspectives on where GenAI may support artistic development, where concerns may arise, and what kinds of resources would be most useful for faculty designing thoughtful AI-integrated assignments.
+
+If you are interested, I would appreciate the opportunity to connect for a brief conversation or exchange ideas about how we might support students in developing their own creative voices while engaging responsibly with emerging technologies.
+
+Thank you for your time and for the important work you do in General Education. I look forward to learning from your thoughts, experiences, and perspectives.
+
+Cheers, Katy
 
 ***
 ## Task 3: Peer Initiative Review
