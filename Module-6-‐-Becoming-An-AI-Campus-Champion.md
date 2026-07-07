@@ -72,11 +72,17 @@ Q4: _When designing an AI literacy learning experience for your colleagues, at w
 ## Task 1: AI Adoption Initiative Design Canvas
 
 <u>Problem Statement:</u> Large-enrollment online writing courses often make it difficult to provide students with meaningful opportunities to practice revision, develop an authentic artistic voice, and receive timely formative feedback at scale.
+
 <u>Target Audience:</u> Undergraduate students enrolled in WFSC 140 *Wildlife at the Movies*, with materials designed for instructors teaching large-enrollment General Education and writing-intensive courses across the University of Arizona.
+
 <u>AI Tools and Approach:</u> Students use approved GenAI tools (e.g., ChatGPT, Gemini, Claude) to generate film reviews in the style of professional critics, revise AI-generated drafts using course concepts, evaluate the AI's interpretation of artistic voice, and reflect on authorship, creativity, and revision through a structured sequence of five assignments.
+
 <u>Ethical Safeguards:</u> Clearly define permitted and prohibited AI use, require disclosure of AI assistance, emphasize human authorship and revision, provide academic integrity guidance, and require students to critically evaluate rather than simply accept AI-generated content.
+
 <u>Equity Considerations:</u> Provide standardized prompts, reflection templates, grading rubrics, and instructor guidance so all students have consistent expectations and opportunities to develop writing skills regardless of prior AI experience, while designing the toolkit for transferability across disciplines.
+
 <u>Success Metrics:</u> Completion of the five-module toolkit; successful implementation in WFSC 140; evidence of stronger student reflection and revision; creation of reusable instructor resources; dissemination through University of Arizona teaching communities and eventual scholarly publication.
+
 <u>Rollout Plan:</u> (Step 1) Develop and revise the five GenAI-supported writing modules during the AI Campus Champions Cohort. (Step 2) Pilot the materials in WFSC 140, collecting student work and refining assignments, rubrics, and implementation guides. (Step 3) Share the finalized digital toolkit through University teaching and learning communities and prepare it for broader adoption and publication. 
 
 <u>Elevator Pitch:</u> This project transforms GenAI from a writing shortcut into a structured learning partner that helps students strengthen revision, artistic voice, and critical thinking while providing instructors with a scalable, evidence-based toolkit for teaching writing in large online courses.
