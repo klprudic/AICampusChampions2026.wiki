@@ -123,7 +123,7 @@ Q4: _When designing an AI literacy learning experience for your colleagues, at w
 | 65 | **Pilot Launch:** Deploy toolkit in WFSC 140. | Students/TAs | Live LMS | Initial tech bugs. | Launch active tech help board. |
 |73 | **Feedback:** Review early student work/clarity. | Graduate TAs | Brief surveys | Low response rate. | Embed surveys in reflections. |
 | 79 | **Package Kit:** Bundle files into clean folder structure. | UA Libraries | Final files | Messy file layout. | Order folders by workflow steps. |
-| 86 | **Share:** Disseminate to UA and outline journal article. | Campus Net | Journal guides | Formatting limits. | Focus paper on open-access link. |
+| 86 | **Share:** Disseminate to UA and outline journal article. | UCATT | Prompt Journal | Making instructions solid across all current and future GenAI platforms. | Use a GitHub repo for updated version control. |
 
 **Concept Map Revision**
 
