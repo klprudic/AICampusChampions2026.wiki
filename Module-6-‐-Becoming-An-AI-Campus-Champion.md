@@ -71,7 +71,8 @@ Q4: _When designing an AI literacy learning experience for your colleagues, at w
 ***
 ## Task 1: AI Adoption Initiative Design Canvas
 
-Image insert
+![image](https://github.com/klprudic/AICampusChampions2026/blob/main/Images/PersonalGenAIWorkflow.png)
+
 
 <u>Problem Statement:</u>
 <u>Target Audience:</u>
