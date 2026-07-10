@@ -157,9 +157,10 @@ Cheers, Katy
 
 **Concept Map Revision**
 
+*Module 1 Concept Map*
 ![image](https://github.com/klprudic/AICampusChampions2026/blob/main/Images/ConceptMapDraft.png)
 
-Insert Revised Concept Map
+*Revised Concept Map*
 
 <u>Revision Notes:</u> There are 5 new nodes: (Node 1) . (Node 2) . (Node 3) . (Node 4) . (Node 5) . There are 3 new connections: (Connection 1) . (Connection 2) . (Connection 3) .
 
