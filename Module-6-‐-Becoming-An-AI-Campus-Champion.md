@@ -161,8 +161,9 @@ Cheers, Katy
 ![image](https://github.com/klprudic/AICampusChampions2026/blob/main/Images/ConceptMapDraft.png)
 
 *Revised Concept Map*
+![image](https://github.com/klprudic/AICampusChampions2026/blob/main/Images/ConceptMap-M6-Prudic.png)
 
-<u>Revision Notes:</u> There are 5 new nodes: (Node 1) . (Node 2) . (Node 3) . (Node 4) . (Node 5) . There are 3 new connections: (Connection 1) . (Connection 2) . (Connection 3) .
+<u>Revision Notes:</u> There are 7 new nodes: Hallucination (Node 1), Fairness Framework (Node 2), Jagged Frontier (Node 3), AI Risk Management Framework (AI RMF)(Node 4), and Stochastic Parrot (Node 5), Human-in-the-Loop (Node 6), and Community of Practice (Node 7). There are 3 new connections: Large Language Model (LLM) → Human-in-the-Loop (Connection 1), Foundation Model → Fairness Framework (Connection 2), and Large Language Model (LLM) → AI Risk Management Framework (AI RMF)(Connection 3) .
 
 
 
