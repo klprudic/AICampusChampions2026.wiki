@@ -11,4 +11,5 @@
 + <u>**Film Review Materials</u>:** [Assignment Example](https://github.com/klprudic/AICampusChampions2026/blob/main/Documents/Capstone-Example.pdf)
 + <u>**Film Review Materials</u>:** [Assignment Rubric](https://github.com/klprudic/AICampusChampions2026/blob/main/Documents/Capstone-Rubric.pdf)
 + <u>**Film Review Materials</u>:** [GenAI Use Guidelines](https://github.com/klprudic/AICampusChampions2026/blob/main/Documents/Capstone-UseGuidelines.pdf)
++ <u>**Film Review Materials</u>:** [Understanding AI Video](https://www.youtube.com/watch?v=aBUniZHgCnE)
 
